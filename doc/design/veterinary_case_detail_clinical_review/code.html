@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-secondary-container": "#007230",
+          "tertiary-fixed-dim": "#b4c5ff",
+          "surface-variant": "#d9e3f6",
+          "on-surface-variant": "#3f493f",
+          "on-tertiary-fixed": "#00174b",
+          "outline": "#6f7a6e",
+          "on-tertiary-fixed-variant": "#003ea8",
+          "on-background": "#121c2a",
+          "inverse-primary": "#79db8d",
+          "secondary-container": "#7cf994",
+          "surface-tint": "#006d30",
+          "on-primary": "#ffffff",
+          "surface-bright": "#f8f9ff",
+          "error-container": "#ffdad6",
+          "primary-container": "#15803d",
+          "on-tertiary-container": "#f2f2ff",
+          "tertiary-container": "#2865ed",
+          "inverse-on-surface": "#eaf1ff",
+          "primary-fixed": "#95f8a7",
+          "primary": "#00652c",
+          "surface-container-highest": "#d9e3f6",
+          "background": "#f8f9ff",
+          "surface-container": "#e6eeff",
+          "on-surface": "#121c2a",
+          "secondary-fixed": "#7ffc97",
+          "on-secondary-fixed-variant": "#005320",
+          "secondary": "#006e2d",
+          "primary-fixed-dim": "#79db8d",
+          "on-secondary": "#ffffff",
+          "on-primary-fixed": "#00210a",
+          "surface": "#f8f9ff",
+          "surface-dim": "#d0dbed",
+          "inverse-surface": "#27313f",
+          "tertiary-fixed": "#dbe1ff",
+          "on-error": "#ffffff",
+          "on-primary-fixed-variant": "#005323",
+          "error": "#ba1a1a",
+          "surface-container-high": "#dee9fc",
+          "on-error-container": "#93000a",
+          "surface-container-low": "#eff4ff",
+          "tertiary": "#004cca",
+          "on-primary-container": "#d3ffd5",
+          "on-secondary-fixed": "#002109",
+          "on-tertiary": "#ffffff",
+          "secondary-fixed-dim": "#62df7d",
+          "surface-container-lowest": "#ffffff",
+          "outline-variant": "#becabc"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin-tablet": "1.5rem",
+          "space-2xl": "3rem",
+          "space-lg": "1.5rem",
+          "gutter": "1rem",
+          "margin-desktop": "2.5rem",
+          "gutter-desktop": "1.5rem",
+          "space-xs": "0.25rem",
+          "space-sm": "0.5rem",
+          "space-xl": "2rem",
+          "space-md": "1rem",
+          "margin": "1rem"
+        },
+        "fontFamily": {
+          "headline-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "display-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-md": [
+            "Plus Jakarta Sans"
+          ],
+          "label-md": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg-mobile": [
+            "Plus Jakarta Sans"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "body-md": [
+            "Plus Jakarta Sans"
+          ],
+          "label-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "label-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "display-lg-mobile": [
+            "Plus Jakarta Sans"
+          ],
+          "body-sm": [
+            "Plus Jakarta Sans"
+          ]
+        },
+        "fontSize": {
+          "headline-sm": [
+            "18px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "600"
+            }
+          ],
+          "display-lg": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "fontWeight": "700"
+            }
+          ],
+          "headline-lg": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "fontWeight": "700"
+            }
+          ],
+          "headline-md": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "600"
+            }
+          ],
+          "label-md": [
+            "14px",
+            {
+              "lineHeight": "18px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg-mobile": [
+            "22px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "700"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-md": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-sm": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "fontWeight": "600"
+            }
+          ],
+          "label-lg": [
+            "16px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "600"
+            }
+          ],
+          "display-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "34px",
+              "fontWeight": "700"
+            }
+          ],
+          "body-sm": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 overflow-y-auto"><div class="h-16 px-6 flex items-center gap-3"><img alt="Brand logo. - Primary color: #15803d
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-md
+" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XMqyoXCcfv2nkHuQEe_oiTCHOXdfJthDS90-t7Vr_WZWTrodxz3g6j6YA_e_kqahQyDHhRzqRLEZqA4ujtMwSjsvdoR_F3prz8SCXX3if6vj-mLJE8EcMYkjpmXOqZkQUTIIEwX5NGz-pRwKLjS0QPdFRKZBvxeZwZl7PNGZPBdVZmw9mTDMYOd_XVJjezR4e_b_RaLWYL6WIbiQaS7a0F7M-rgfAbf1o30HGlFyP7-mxxr7-9oepPgMki"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">PashuSetu</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none">Veterinary Network</span></div></div><div class="px-4 py-2"><div class="px-3 py-1.5 rounded-lg bg-surface-container-low flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Network Jurisdiction</span><span class="font-label-sm text-label-sm text-primary font-semibold">Zone KA-04</span></div></div><nav class="flex-1 px-3 py-2 space-y-1" data-active-classes="bg-primary-container text-on-primary font-semibold rounded-lg shadow-[0_1px_3px_0_rgba(22,101,52,0.04)]"><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span>Dashboard</a><a aria-current="page" class="flex items-center gap-3 px-3 py-2.5 transition-all bg-primary-container text-on-primary font-semibold rounded-lg shadow-[0_1px_3px_0_rgba(22,101,52,0.04)]" data-path="cases" href="#"><span class="material-symbols-outlined text-[20px]">medical_services</span>Cases</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="animals" href="#"><span class="material-symbols-outlined text-[20px]">pets</span>Animals</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="farmers" href="#"><span class="material-symbols-outlined text-[20px]">group</span>Farmers</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="laboratory" href="#"><span class="material-symbols-outlined text-[20px]">biotech</span>Laboratory</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="outbreaks" href="#"><span class="material-symbols-outlined text-[20px]">warning</span>Outbreaks</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="map" href="#"><span class="material-symbols-outlined text-[20px]">map</span>Map</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="vaccination" href="#"><span class="material-symbols-outlined text-[20px]">vaccines</span>Vaccination</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="reports" href="#"><span class="material-symbols-outlined text-[20px]">summarize</span>Reports</a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span>Settings</a></nav></div><div class="p-3 bg-surface-container-lowest"><div class="flex items-center gap-3 p-2 rounded-xl bg-surface-container-low"><div class="relative"><img alt="Profile" class="w-9 h-9 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPhG0u19FuYbMRSWsCsoytmu34Jt84FKTEzuykeSDMHa_uDXZljLZ6xJ1a_Yasx06clmQ-dzSwElw5vkeHA9eedx7WVAgYJtut573aEp8usYZvtHekB4VPkO94XtORuSknOMELtuwNd22LcimEUOeTX-PQuaeXekR3itm2co3TSlHTXSu5nilhitERW5TCPn5PrgqQXT2-Uymo54lbzYQ9mCj_onvZbRxNrROH8RfqAKu4DBJVhNpNYQ"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary-container shadow-[0_0_0_2px_#ffffff]"></span></div><div class="flex flex-col min-w-0 flex-1"><span class="font-label-md text-label-md text-on-surface truncate">Dr. Anil Kumar</span><div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Veterinary Officer • Online</span></div></div></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 flex items-center justify-between px-6 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-6"><div class="relative flex items-center w-80"><span class="material-symbols-outlined absolute left-3 text-[18px] text-on-surface-variant">search</span><input class="w-full h-10 pl-9 pr-3 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant outline-none focus:bg-surface-container-high transition-colors" placeholder="Search cases, tag ID, farmer mobile..." type="text"/></div><div class="hidden xl:flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant"><span class="material-symbols-outlined text-[16px] text-primary">sync</span><span class="font-label-sm text-label-sm text-on-surface-variant">Synced • Karnataka Taluk Grid 560084</span></div></div><div class="flex items-center gap-3"><div class="hidden lg:flex items-center gap-2"><button class="h-10 px-3.5 rounded-lg bg-primary font-label-md text-label-md text-on-primary flex items-center gap-1.5 hover:bg-primary/90 transition-all"><span class="material-symbols-outlined text-[18px]">add</span><span>New Case</span></button><button class="h-10 px-3 rounded-lg bg-surface-container-low font-label-md text-label-md text-on-surface hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">call</span><span>Contact Farmer</span></button><button class="h-10 px-3 rounded-lg bg-surface-container-low font-label-md text-label-md text-on-surface hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">science</span><span>Request Lab</span></button><button class="h-10 px-3 rounded-lg bg-surface-container-low font-label-md text-label-md text-on-surface hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">explore</span><span>Open Map</span></button></div><div class="h-6 w-px bg-surface-variant mx-1"></div><div class="relative flex items-center justify-center w-10 h-10 rounded-lg hover:bg-surface-container-low cursor-pointer transition-colors"><span class="material-symbols-outlined text-[20px] text-on-surface-variant">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error"></span></div><div class="flex items-center gap-2.5 pl-1"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPhG0u19FuYbMRSWsCsoytmu34Jt84FKTEzuykeSDMHa_uDXZljLZ6xJ1a_Yasx06clmQ-dzSwElw5vkeHA9eedx7WVAgYJtut573aEp8usYZvtHekB4VPkO94XtORuSknOMELtuwNd22LcimEUOeTX-PQuaeXekR3itm2co3TSlHTXSu5nilhitERW5TCPn5PrgqQXT2-Uymo54lbzYQ9mCj_onvZbRxNrROH8RfqAKu4DBJVhNpNYQ"/><div class="hidden 2xl:flex flex-col"><span class="font-label-sm text-label-sm text-on-surface leading-none font-semibold">Dr. Anil Kumar</span><span class="font-label-sm text-label-sm text-on-surface-variant text-[11px]">KA-VET-098</span></div></div></div></header><main class="relative pt-16 min-h-screen bg-background w-full px-6 lg:px-8"><div class="flex flex-col w-full pb-16">
+<!-- Top Context Header & Clinical Metadata Bar -->
+<section class="mb-6 pt-4">
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-4 bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex flex-col space-y-2">
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">Cases</a>
+<span>/</span>
+<span class="text-primary font-semibold">Case #PS2026-1048</span>
+<span class="mx-1.5 inline-block w-1 h-1 rounded-full bg-outline"></span>
+<span class="inline-flex items-center gap-1 text-primary-container bg-surface-container-low px-2 py-0.5 rounded-full font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+            Real-time taluk mesh (District Vet Portal 560084)
+          </span>
+</div>
+<div class="flex flex-wrap items-baseline gap-3">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Cow #PS1024 — Gauri (ಗೌರಿ)
+          </h1>
+<span class="font-label-md text-label-md px-3 py-1 rounded-full bg-error-container text-on-error-container font-bold flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+            HIGH RISK • 82/100 AI Triage
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          High-risk veterinary review • Mandya Taluk Veterinary Jurisdiction (Zone KA-04) • Reported 24 min ago by Paravet Unit
+        </p>
+</div>
+<!-- Action Cluster -->
+<div class="flex flex-wrap items-center gap-2.5">
+<a class="h-11 px-4 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md flex items-center gap-2 transition-colors" href="tel:+919845100000">
+<span class="material-symbols-outlined text-[18px] text-primary">call</span>
+<span>Contact Farmer</span>
+</a>
+<button class="h-11 px-4 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md flex items-center gap-1.5 transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">share</span>
+<span>Escalate to District</span>
+</button>
+<button class="h-11 w-11 rounded-lg bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface-variant transition-colors" title="Additional actions" type="button">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Horizontal Workflow Stepper Tracker -->
+<section class="mb-6">
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-sm">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+<!-- Step 1 -->
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">1. Reported</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">10:20 AM • Suresh K.</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">2. AI Screened</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">10:22 AM • Score 82/100</span>
+</div>
+</div>
+<!-- Step 3: ACTIVE -->
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed shadow-sm relative overflow-hidden">
+<div class="w-8 h-8 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shrink-0">
+<span class="w-2.5 h-2.5 rounded-full bg-on-tertiary animate-ping"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-tertiary-fixed font-bold truncate">3. Vet Review</span>
+<span class="px-1.5 py-0.2 rounded bg-tertiary text-on-tertiary font-label-sm text-[10px] uppercase font-bold">In-Progress</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant truncate">Dr. Anil Kumar</span>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="font-label-sm text-label-sm font-bold">4</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface-variant truncate">4. Lab Testing</span>
+<span class="font-label-sm text-label-sm text-outline truncate">Pending decision</span>
+</div>
+</div>
+<!-- Step 5 -->
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="font-label-sm text-label-sm font-bold">5</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface-variant truncate">5. Containment</span>
+<span class="font-label-sm text-label-sm text-outline truncate">Upcoming action</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Prominent Animal & Owner Identification Card -->
+<section class="mb-6">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col lg:flex-row items-stretch gap-6">
+<!-- Cow Subject Media -->
+<div class="relative w-full lg:w-48 h-48 rounded-lg overflow-hidden bg-surface-container shrink-0">
+<img alt="Indian Gir cow Gauri with convex forehead and curved horns" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw"/>
+<div class="absolute top-2 left-2 px-2 py-1 rounded bg-inverse-surface/85 text-inverse-on-surface font-label-sm text-label-sm font-medium flex items-center gap-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[14px]">sell</span>
+<span>TAG: IN-KA-4029</span>
+</div>
+<div class="absolute bottom-2 left-2 right-2 px-2 py-1 rounded bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-between">
+<span class="font-label-sm text-[11px] text-on-surface font-bold">Gir Cattle</span>
+<span class="font-label-sm text-[11px] text-primary font-semibold">RFID Active</span>
+</div>
+</div>
+<!-- Core Vitals & Herd Registry Meta -->
+<div class="flex-1 flex flex-col justify-between space-y-4">
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md text-on-surface font-bold">Gauri (ಗೌರಿ)</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface-variant font-medium">INAPH: 580041893</span>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">Pure Gir Line</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Female • 4 yrs 2 mos • Weight: ~380 kg • Milking (Lactation cycle 2, Day 118)
+            </p>
+</div>
+<button class="self-start px-3.5 py-2 rounded-lg bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md font-semibold flex items-center gap-2 transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+<span>OPEN HEALTH PASSPORT</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+<!-- Metric Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+<div class="p-3 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Owner / Guardian</span>
+<span class="font-label-md text-label-md text-on-surface font-bold block mt-0.5">Suresh Kumar</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant truncate block">Mandya Herd Unit #4</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Milk Yield Anomaly</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="material-symbols-outlined text-[18px] text-error">trending_down</span>
+<span class="font-label-md text-label-md text-error font-bold">-1.8 L / day</span>
+</div>
+<span class="font-body-sm text-[12px] text-on-surface-variant truncate block">Last log: Today 06:15</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Deworming Schedule</span>
+<span class="font-label-md text-label-md text-on-surface font-bold block mt-0.5">94 days ago</span>
+<span class="font-body-sm text-[12px] text-outline truncate block">Albendazole Bolus</span>
+</div>
+<div class="p-3 rounded-lg bg-error-container/40">
+<span class="font-label-sm text-label-sm text-error block font-medium">LSD Booster Alert</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="material-symbols-outlined text-[18px] text-error">warning</span>
+<span class="font-label-md text-label-md text-error font-bold">Overdue (74d)</span>
+</div>
+<span class="font-body-sm text-[12px] text-error truncate block">Last dose: Sep 2024</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main 2-Column Clinical Workspace -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- LEFT COLUMN: Clinical Evidence & Triangulation (~58%) -->
+<div class="lg:col-span-7 space-y-6">
+<!-- Animal Inspection Photographic Gallery Card -->
+<section class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">photo_library</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Field Photographic Evidence</h2>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded bg-surface-container-low text-on-surface-variant font-medium">
+            4 inspection photos captured via PashuSetu Mobile
+          </span>
+</div>
+<!-- Main Photo Viewer Container -->
+<div class="relative w-full h-80 rounded-xl overflow-hidden bg-inverse-surface mb-3">
+<img alt="Full body inspection of Gir cow showing cutaneous nodule regions" class="w-full h-full object-cover" id="mainInspectionViewer" src="https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw"/>
+<div class="absolute top-3 left-3 bg-inverse-surface/85 backdrop-blur-md px-3 py-1.5 rounded-lg text-inverse-on-surface font-label-sm text-label-sm flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span id="viewerLabel">Left Flank Close-Up • Active Nodular Lesion</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 bg-inverse-surface/80 backdrop-blur-md p-2.5 rounded-lg text-inverse-on-surface">
+<div class="flex items-center gap-4 text-xs font-medium">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-secondary-fixed">verified</span> Subject verified</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-secondary-fixed">wb_sunny</span> Good field lighting</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-secondary-fixed">center_focus_strong</span> Nodular lesions clear</span>
+</div>
+<button class="px-2 py-1 rounded bg-surface-container-lowest/20 hover:bg-surface-container-lowest/30 font-label-sm text-[11px] text-inverse-on-surface flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">zoom_in</span> Full Res (1080p)
+            </button>
+</div>
+</div>
+<!-- Interactive Thumbnail Strip -->
+<div class="grid grid-cols-4 gap-3">
+<button class="relative h-20 rounded-lg overflow-hidden bg-surface-container-high focus:outline-none ring-2 ring-primary" onclick="document.getElementById('mainInspectionViewer').src='https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw'; document.getElementById('viewerLabel').innerText='Left Flank Close-Up • Active Nodular Lesion';" type="button">
+<img alt="Flank lesion focus" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw"/>
+<span class="absolute bottom-0 inset-x-0 bg-inverse-surface/75 text-inverse-on-surface font-label-sm text-[10px] text-center py-0.5 truncate">Flank Nodules</span>
+</button>
+<button class="relative h-20 rounded-lg overflow-hidden bg-surface-container-high focus:outline-none opacity-80 hover:opacity-100 transition-opacity" onclick="document.getElementById('mainInspectionViewer').src='https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw'; document.getElementById('viewerLabel').innerText='Whole Body Standing Posture • Lethargic stance';" type="button">
+<img alt="Whole cow standing stance" class="w-full h-full object-cover brightness-95" src="https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw"/>
+<span class="absolute bottom-0 inset-x-0 bg-inverse-surface/75 text-inverse-on-surface font-label-sm text-[10px] text-center py-0.5 truncate">Full Body</span>
+</button>
+<button class="relative h-20 rounded-lg overflow-hidden bg-surface-container-high focus:outline-none opacity-80 hover:opacity-100 transition-opacity" onclick="document.getElementById('mainInspectionViewer').src='https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw'; document.getElementById('viewerLabel').innerText='Cranial &amp; Muzzle Inspection • Serous nasal discharge note';" type="button">
+<img alt="Gir cow head and muzzle examination" class="w-full h-full object-cover contrast-105" src="https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw"/>
+<span class="absolute bottom-0 inset-x-0 bg-inverse-surface/75 text-inverse-on-surface font-label-sm text-[10px] text-center py-0.5 truncate">Muzzle / Eyes</span>
+</button>
+<button class="relative h-20 rounded-lg overflow-hidden bg-surface-container-high focus:outline-none opacity-80 hover:opacity-100 transition-opacity" onclick="document.getElementById('mainInspectionViewer').src='https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw'; document.getElementById('viewerLabel').innerText='Prescapular Lymph Node Area • Pronounced swelling';" type="button">
+<img alt="Shoulder area inspection view" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw"/>
+<span class="absolute bottom-0 inset-x-0 bg-inverse-surface/75 text-inverse-on-surface font-label-sm text-[10px] text-center py-0.5 truncate">Prescapular Node</span>
+</button>
+</div>
+</section>
+<!-- Transparent Sourced Symptoms Checklist -->
+<section class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">stethoscope</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Reported Symptoms &amp; Field Observations</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">verified_user</span> Multi-source Verified
+          </span>
+</div>
+<div class="space-y-3">
+<!-- Item 1 -->
+<div class="p-3.5 rounded-lg bg-surface-container-low flex items-start justify-between gap-4">
+<div class="flex items-start gap-3">
+<span class="text-xl">🌡️</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold block">Pyrexia / Mild Fever (103.4°F)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Elevated rectal temp measured during Paravet site visit. Normal: 101.5°F</span>
+</div>
+</div>
+<span class="shrink-0 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+              Source: Paravet Verified
+            </span>
+</div>
+<!-- Item 2 -->
+<div class="p-3.5 rounded-lg bg-surface-container-low flex items-start justify-between gap-4">
+<div class="flex items-start gap-3">
+<span class="text-xl">🍽️</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold block">Reduced Feed Intake &amp; Anorexia (-40%)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Refusing dry fodder since yesterday evening; water consumption halved.</span>
+</div>
+</div>
+<span class="shrink-0 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+              Source: Farmer Voice Note + Dairy Log
+            </span>
+</div>
+<!-- Item 3 -->
+<div class="p-3.5 rounded-lg bg-surface-container-low flex items-start justify-between gap-4">
+<div class="flex items-start gap-3">
+<span class="text-xl">🩹</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold block">3 Cutaneous Nodular Lesions (1.5 - 2 cm)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Firm, round, raised dermal nodules on left lateral thorax and neck area.</span>
+</div>
+</div>
+<span class="shrink-0 px-2.5 py-1 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+              AI Vision Detected + Sakhi Confirmed
+            </span>
+</div>
+<!-- Item 4 -->
+<div class="p-3.5 rounded-lg bg-surface-container-low flex items-start justify-between gap-4">
+<div class="flex items-start gap-3">
+<span class="text-xl">🐄</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold block">Sluggish Gait &amp; Reduced Rumination</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Reluctance to walk; ruminating chewing episodes observed under 12 min/hr.</span>
+</div>
+</div>
+<span class="shrink-0 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+              Source: Direct Observation
+            </span>
+</div>
+<!-- Item 5 -->
+<div class="p-3.5 rounded-lg bg-surface-container-low flex items-start justify-between gap-4">
+<div class="flex items-start gap-3">
+<span class="text-xl">📍</span>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold block">Active Vector / Cluster Exposure</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">2 confirmed cutaneous nodular outbreaks within 7.4 km radius in last 72 hours.</span>
+</div>
+</div>
+<span class="shrink-0 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+              Source: Taluk Grid Surveillance
+            </span>
+</div>
+</div>
+</section>
+<!-- AI Screening & Epidemiological Corroboration Card -->
+<section class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[24px]">psychology</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Multimodal AI Screening Synthesis</h2>
+</div>
+<span class="font-label-md text-label-md px-3 py-1 rounded-full bg-error-container text-on-error-container font-bold">
+            Risk Score: 82 / 100
+          </span>
+</div>
+<div class="space-y-4">
+<!-- Leading differential -->
+<div class="p-4 rounded-lg bg-surface-container-low">
+<div class="flex items-center justify-between mb-1.5">
+<span class="font-label-md text-label-md text-on-surface font-bold">Primary Differential Hypothesis</span>
+<span class="font-label-sm text-label-sm text-error font-bold">88% Match Confidence</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-primary font-bold">
+              Infectious Cutaneous Dermatitis (Suspected Capripoxvirus / Lumpy Skin Disease)
+            </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Corroborated by circular discrete skin lesions, pyrexia, regional lymphadenopathy, and proximate geographic outbreak vectors.
+            </p>
+</div>
+<!-- Secondary differentials bar -->
+<div class="space-y-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">Alternative Differentials</span>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-xs">
+<span class="font-body-sm text-body-sm text-on-surface">Bovine Ephemeral Fever (Three-day sickness)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">42% weight</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 42%;"></div>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex items-center justify-between text-xs">
+<span class="font-body-sm text-body-sm text-on-surface">Secondary Allergic Dermatitis / Demodicosis</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">21% weight</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-outline rounded-full" style="width: 21%;"></div>
+</div>
+</div>
+</div>
+<!-- Explainability Accordion Detail -->
+<div class="p-3.5 rounded-lg bg-surface-container-low text-on-surface-variant space-y-2">
+<div class="flex items-center justify-between cursor-pointer">
+<span class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary">analytics</span>
+                Why was this score computed? (Feature Attribution)
+              </span>
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant space-y-1 pt-1">
+<p>• Visual analysis: 3 elevated cutaneous lesions match Capripox morphology (+38 pts)</p>
+<p>• Spatial proximity: Mandya cluster KA-04 active within 7.4 km radius (+24 pts)</p>
+<p>• Physiological telemetry: Pyrexia 103.4°F + Acute anorexia drop (+20 pts)</p>
+</div>
+</div>
+<!-- Ethical Safeguard banner -->
+<div class="p-3 rounded-lg bg-surface flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-primary shrink-0 mt-0.5">policy</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong>Responsible AI Safeguard:</strong> This machine learning screening provides clinical decision-support and triage prioritization. Full diagnostic, therapeutic, and containment authority remains strictly with the registered Veterinary Officer.
+            </p>
+</div>
+</div>
+</section>
+<!-- Nearby Health Activity GIS Cluster Preview -->
+<section class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">hub</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Epidemiological Spatial Context (Hosur-Mandya Grid)</h2>
+</div>
+<button class="font-label-sm text-label-sm text-primary font-bold hover:underline flex items-center gap-1" type="button">
+            VIEW SURVEILLANCE MAP →
+          </button>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error animate-ping"></span>
+<span class="font-label-md text-label-md text-on-surface font-bold">2 Suspected Cases within 7.4 km Radius</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface text-on-surface-variant">Zone KA-04 Alert</span>
+</div>
+<!-- Map location preview -->
+<div class="w-full h-44 bg-surface-container-high rounded-lg overflow-hidden relative flex items-center justify-center" data-location="Mandya, Karnataka, India" style="">
+<div class="absolute inset-0 bg-surface-container-highest/60 backdrop-blur-[1px] flex flex-col items-center justify-center p-4 text-center">
+<span class="material-symbols-outlined text-[32px] text-primary mb-1">distance</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">Mandya Rural Sector 4 • Vector Surveillance Buffer</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant max-w-md mt-1">
+                NDDB Privacy Protected: Exact geo-coordinates and farmer PII are masked to taluk centroid.
+              </span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 text-center pt-1">
+<div class="p-2 rounded bg-surface">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Neighboring Village (Hosur East)</span>
+<span class="font-label-md text-label-md text-on-surface font-bold block mt-0.5">1 Cow Quarantined (Day 3)</span>
+</div>
+<div class="p-2 rounded bg-surface">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Vector Index (Stomoxys calcitrans)</span>
+<span class="font-label-md text-label-md text-error font-bold block mt-0.5">High Density Post-Monsoon</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- RIGHT COLUMN: Clinical Decision & Action Suite (~42%) -->
+<div class="lg:col-span-5 space-y-6">
+<!-- Veterinary Assessment & Order Card -->
+<section class="bg-surface-container-lowest p-6 rounded-xl shadow-sm space-y-5">
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">assignment</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Veterinary Assessment &amp; Order</h2>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Dr. Anil Kumar</span>
+</div>
+<!-- Clinical Impression Selection -->
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold block">
+            Clinical Impression / Working Diagnosis
+          </label>
+<div class="relative">
+<select class="w-full h-12 px-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface outline-none cursor-pointer">
+<option selected="">Suspected Acute Cutaneous Dermatitis (LSD Suspect)</option>
+<option>Bovine Ephemeral Fever (Three-day Sickness)</option>
+<option>Cutaneous Streptothricosis (Dermatophilosis)</option>
+<option>Insect Hypersensitivity / Urticaria</option>
+<option>Traumatic Cellulitis</option>
+</select>
+</div>
+</div>
+<!-- Diagnostic Category Chips -->
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-semibold block">Etiological Category</label>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold flex items-center gap-1 cursor-pointer">
+<span class="material-symbols-outlined text-[14px]">check</span> Viral / Infectious
+            </span>
+<span class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container cursor-pointer">
+              Parasitic
+            </span>
+<span class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container cursor-pointer">
+              Toxic / Allergenic
+            </span>
+<span class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container cursor-pointer">
+              Bacterial
+            </span>
+</div>
+</div>
+<!-- Clinical Examination Notes -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-semibold block">
+              Official Clinical Notes
+            </label>
+<span class="font-label-sm text-[12px] text-outline">Mandatory for State Health Log</span>
+</div>
+<textarea class="w-full p-3.5 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface outline-none focus:bg-surface-container-high transition-colors resize-none leading-relaxed" rows="5">Cow presents with mild pyrexia (103.4°F), anorexia since yesterday. Inspection of uploaded imagery reveals circumscribed nodular intradermal lesions (1.5-2 cm) on left flank and prescapular region. Regional lymph nodes appear slightly enlarged. Given the active cluster in Hosur Panchayat (7.4 km), suspected Capripoxvirus. Urgent confirmatory skin punch/scab PCR sample required prior to therapeutic protocol.</textarea>
+</div>
+<!-- Prescribed Action Multi-Select Checkboxes -->
+<div class="space-y-2.5 pt-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold block">
+            Prescribed Bio-security &amp; Immediate Interventions
+          </label>
+<div class="space-y-2">
+<!-- Option 1 -->
+<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input checked="" class="mt-1 h-5 w-5 rounded text-primary focus:ring-0 accent-primary-container" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Isolate animal from herd immediately</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Physical shed separation (minimum 10m buffer) &amp; separate feeding vessel.</span>
+</div>
+</label>
+<!-- Option 2 -->
+<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input checked="" class="mt-1 h-5 w-5 rounded text-primary focus:ring-0 accent-primary-container" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Request urgent confirmatory laboratory testing</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Skin scab PCR sample dispatch to Mandya District Animal Health Diagnostic Lab.</span>
+</div>
+</label>
+<!-- Option 3 -->
+<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input checked="" class="mt-1 h-5 w-5 rounded text-primary focus:ring-0 accent-primary-container" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Symptomatic antipyretic &amp; antiseptic wound care</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Meloxicam + Paracetamol bolus; topical fly-repellent antiseptic spray on nodules.</span>
+</div>
+</label>
+<!-- Option 4 -->
+<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input class="mt-1 h-5 w-5 rounded text-primary focus:ring-0 accent-primary-container" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Herd Movement Restriction Notice</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Suspend cattle transport and local haat sale permissions for Mandya Unit #4.</span>
+</div>
+</label>
+</div>
+</div>
+</section>
+<!-- Prominent Laboratory Investigation Card -->
+<section class="bg-tertiary-container text-on-tertiary-container p-6 rounded-xl shadow-sm space-y-4">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[24px]">biotech</span>
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-tertiary-container">Diagnostic Sample Verification</h3>
+<span class="font-label-sm text-label-sm opacity-90">Laboratory Order Protocol</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded bg-surface-container-lowest text-tertiary font-label-sm text-label-sm font-bold">
+            Priority: 24h TAT
+          </span>
+</div>
+<div class="space-y-2 p-3.5 rounded-lg bg-surface-container-lowest/15 backdrop-blur-sm text-on-tertiary-container font-body-sm text-body-sm">
+<div class="flex justify-between">
+<span class="opacity-80">Specimen Target:</span>
+<span class="font-semibold">Cutaneous Scab &amp; EDTA Whole Blood</span>
+</div>
+<div class="flex justify-between">
+<span class="opacity-80">Assay Requested:</span>
+<span class="font-semibold">Capripox Real-Time PCR Assay</span>
+</div>
+<div class="flex justify-between">
+<span class="opacity-80">Receiving Center:</span>
+<span class="font-semibold">Mandya Dist Animal Health Lab</span>
+</div>
+</div>
+<button class="w-full h-12 rounded-lg bg-surface-container-lowest text-tertiary font-label-md text-label-md font-bold hover:bg-surface-container-low transition-colors flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">science</span>
+<span>DISPATCH LAB ORDER TICKET</span>
+</button>
+</section>
+<!-- Professional Decision & Triage Control Bar -->
+<section class="bg-surface-container-lowest p-6 rounded-xl shadow-sm space-y-3">
+<span class="font-label-md text-label-md text-on-surface font-bold block">Final Decision Signature</span>
+<button class="w-full h-13 py-3.5 rounded-lg bg-primary hover:bg-primary/90 text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span>ACCEPT &amp; SAVE CLINICAL ASSESSMENT</span>
+</button>
+<div class="grid grid-cols-2 gap-2.5">
+<button class="h-11 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span>Follow Up in 24h</span>
+</button>
+<button class="h-11 rounded-lg bg-error-container/40 hover:bg-error-container text-error font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+<span>Reject Screening</span>
+</button>
+</div>
+<div class="pt-2 text-center">
+<span class="font-label-sm text-[11px] text-on-surface-variant">
+            Digitally stamped by Dr. Anil Kumar (VET-KA-MND-402)
+          </span>
+</div>
+</section>
+</div>
+</div>
+<!-- Case Audit Trail & Forensic Timeline -->
+<section class="mt-8">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">history</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Case Progression &amp; Audit Trail</h2>
+</div>
+<span class="font-label-sm text-label-sm px-3 py-1 rounded bg-surface-container-low text-on-surface-variant font-mono font-medium">
+          INAPH Registry Protocol • ID: VET-KA-MND-402
+        </span>
+</div>
+<div class="relative pl-6 space-y-4">
+<!-- Vertical rule indicator -->
+<div class="absolute left-2.5 top-2 bottom-2 w-0.5 bg-surface-container"></div>
+<!-- Log 1 -->
+<div class="relative flex items-start gap-4">
+<div class="absolute -left-6 top-1 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px]">check</span>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-label-md text-label-md text-on-surface font-bold">Case Submitted by Suresh Kumar</span>
+<span class="font-label-sm text-label-sm text-outline">10:20 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Initiated via PashuSetu Farmer Mobile App (Kannada interface). Voice note and 5 images attached.</p>
+</div>
+</div>
+<!-- Log 2 -->
+<div class="relative flex items-start gap-4">
+<div class="absolute -left-6 top-1 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px]">check</span>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-label-md text-label-md text-on-surface font-bold">Photos &amp; Voice Telemetry Processed</span>
+<span class="font-label-sm text-label-sm text-outline">10:21 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Image quality verification passed. Voice note transcribed: "ಆಕಳು ಮೇವು ತಿನ್ನುತ್ತಿಲ್ಲ, ಮೈಮೇಲೆ ಗಂಟುಗಳು ಬಂದಿವೆ" (Cow not eating feed, bumps on body).</p>
+</div>
+</div>
+<!-- Log 3 -->
+<div class="relative flex items-start gap-4">
+<div class="absolute -left-6 top-1 w-5 h-5 rounded-full bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px]">priority_high</span>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-label-md text-label-md text-error font-bold">Multimodal AI Triage Flagged High Risk (82/100)</span>
+<span class="font-label-sm text-label-sm text-outline">10:22 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Automated differential matrix triggered based on skin lesion morphology and nearby vector active nodes.</p>
+</div>
+</div>
+<!-- Log 4 -->
+<div class="relative flex items-start gap-4">
+<div class="absolute -left-6 top-1 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px]">send</span>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-label-md text-label-md text-on-surface font-bold">Zone Notification Dispatched to Dr. Anil Kumar</span>
+<span class="font-label-sm text-label-sm text-outline">10:24 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Push alert delivered to active dashboard. Assigned to Mandya Veterinary Hospital clinical jurisdiction.</p>
+</div>
+</div>
+<!-- Log 5 -->
+<div class="relative flex items-start gap-4">
+<div class="absolute -left-6 top-1 w-5 h-5 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px]">visibility</span>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-label-md text-label-md text-tertiary font-bold">Clinical Review Opened by Dr. Anil Kumar</span>
+<span class="font-label-sm text-label-sm text-outline">10:42 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Officer session verified via biometric credential token. Session active in desktop workstation.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Set the "Cases" navigation link as active in the application shell
+  document.addEventListener("DOMContentLoaded", function() {
+    const navLinks = document.querySelectorAll("nav a");
+    navLinks.forEach(link => {
+      if (link.getAttribute("data-path") === "cases") {
+        link.className = "flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-md text-label-md bg-primary-container text-on-primary font-semibold shadow-sm transition-all";
+      } else {
+        link.className = "flex items-center gap-3 px-3 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all";
+      }
+    });
+  });
+</script></main></div></body></html>

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>PashuSetu — Check My Animal (Take Photos)</title>
+<!-- Tailwind CSS v3 with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Plus Jakarta Sans & Noto Sans Kannada -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Kannada"', 'system-ui', 'sans-serif'],
+            kannada: ['"Noto Sans Kannada"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+              800: '#166534',
+              900: '#14532d',
+            }
+          },
+          boxShadow: {
+            'glow-emerald': '0 0 20px -3px rgba(22, 163, 74, 0.65)',
+            'glow-shutter': '0 0 25px rgba(22, 163, 74, 0.75)',
+          },
+          animation: {
+            'pulse-subtle': 'pulse 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'scan-line': 'scan 3.5s ease-in-out infinite alternate',
+          },
+          keyframes: {
+            scan: {
+              '0%': { top: '8%' },
+              '100%': { top: '88%' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom Styles: Camera Overlays & Optical Reticles -->
+<style data-purpose="custom-viewfinder-styles">
+    /* High sunlight contrast text shadows */
+    .sun-shadow {
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 2px 6px rgba(0,0,0,0.55);
+    }
+    .sun-box-shadow {
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6), inset 0 0 0 1px rgba(255, 255, 255, 0.15);
+    }
+    /* Hide scrollbars in carousel */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans antialiased select-none overflow-x-hidden min-h-screen flex justify-center items-center">
+<!-- BEGIN: MobileDeviceFrame -->
+<main class="relative w-full max-w-[430px] h-[100vh] max-h-[932px] overflow-hidden flex flex-col justify-between shadow-2xl bg-black border border-neutral-900 md:rounded-[42px]">
+<!-- BEGIN: CameraFeedBackground -->
+<div class="absolute inset-0 z-0 pointer-events-none overflow-hidden" data-purpose="camera-viewfinder-feed">
+<img alt="Gir Cow in Karnataka farm yard viewport" class="w-full h-full object-cover object-center transform scale-105 filter brightness-[0.98] contrast-[1.02]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs_Nxs9_JFC4KEC7avbAARCVZ66lfoDtNqRUx3K5o8P-gi6wbX1qJJY9CbWCo6Ye3yvG7EDQxRCtRhK2jJgcnPzUCfvfSKeh_fINNYdqQuqAWVf4PiinAAq2qO-E8xwfpL56RzEKqfB2R1b77V_H4Fml8vh-PFsbqauXqk5TJDUrViX24HstYLWhU2qaDqh6891GZ4bmvHcwqFDbJuicLHUHedmJnps58cYVR_n1jEdKV4Cb01XL425A"/>
+<!-- Vignette Gradients for Legibility Under Strong Sun -->
+<div class="absolute inset-0 bg-gradient-to-b from-black/85 via-transparent to-black/95"></div>
+<div class="absolute inset-0 bg-black/15 pointer-events-none"></div>
+</div>
+<!-- END: CameraFeedBackground -->
+<!-- BEGIN: HeaderSection -->
+<header class="relative z-20 pt-3 pb-2 px-3.5 flex flex-col gap-2 bg-black/45 backdrop-blur-md border-b border-white/10" data-purpose="screen-header">
+<!-- iOS / Phone Notch Spacer & System Top Row -->
+<div class="flex items-center justify-between text-xs text-white/80 font-medium px-1">
+<span class="font-semibold tracking-wider text-xs">09:41</span>
+<div class="flex items-center gap-1.5 text-[11px]">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 text-[10px] font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse mr-1"></span>
+            AI ENGINE ACTIVE
+          </span>
+<span class="inline-flex items-center gap-1 bg-white/10 px-2 py-0.5 rounded-full text-[10px] text-white/90">
+<svg class="w-3 h-3 text-emerald-400" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path>
+</svg>
+            ಆಫ್‌ಲೈನ್ Saved
+          </span>
+</div>
+</div>
+<!-- Navigation & Step Bar -->
+<div class="flex items-center justify-between mt-1">
+<!-- Back Button -->
+<button aria-label="Go Back" class="w-10 h-10 rounded-full bg-white/15 active:bg-white/30 flex items-center justify-center backdrop-blur-sm border border-white/15 transition-all text-white" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<!-- Center: Screen Title & Step Dots -->
+<div class="flex flex-col items-center text-center">
+<div class="flex items-center gap-1.5">
+<span class="text-[10px] tracking-wider uppercase font-extrabold px-2 py-0.5 bg-emerald-600/80 text-emerald-100 rounded-full border border-emerald-400/40">
+              STEP 2 OF 4
+            </span>
+<span class="text-xs font-bold text-white tracking-wide sun-shadow">ಫೋಟೋ ತೆಗೆಯಿರಿ</span>
+</div>
+<h1 class="text-sm font-bold text-white tracking-tight flex items-center gap-1 mt-0.5 sun-shadow">
+            Take Animal Photos
+          </h1>
+<!-- Progress Dots (Step 2 Active) -->
+<div class="flex items-center gap-1 mt-1">
+<span class="w-2.5 h-1.5 rounded-full bg-emerald-400"></span>
+<span class="w-3.5 h-1.5 rounded-full bg-emerald-400 shadow-glow-emerald animate-pulse"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-white/30"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-white/30"></span>
+</div>
+</div>
+<!-- Help Button with Voice / Tooltip -->
+<button aria-label="Help &amp; Instructions" class="w-10 h-10 rounded-full bg-white/15 active:bg-white/30 flex items-center justify-center backdrop-blur-sm border border-white/15 transition-all text-amber-300" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24">
+<path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+<!-- Context Sub-bar: Selected Animal Pill -->
+<div class="mt-0.5 bg-black/60 rounded-xl px-2.5 py-1.5 border border-white/15 flex items-center justify-between" data-purpose="selected-animal-chip">
+<div class="flex items-center gap-2">
+<!-- Mini Cow Avatar / Brand Icon -->
+<div class="w-7 h-7 rounded-lg overflow-hidden bg-brand-700/80 p-0.5 flex-shrink-0 border border-emerald-400/50">
+<img alt="Animal Tag Icon" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XMqyoXCcfv2nkHuQEe_oiTCHOXdfJthDS90-t7Vr_WZWTrodxz3g6j6YA_e_kqahQyDHhRzqRLEZqA4ujtMwSjsvdoR_F3prz8SCXX3if6vj-mLJE8EcMYkjpmXOqZkQUTIIEwX5NGz-pRwKLjS0QPdFRKZBvxeZwZl7PNGZPBdVZmw9mTDMYOd_XVJjezR4e_b_RaLWYL6WIbiQaS7a0F7M-rgfAbf1o30HGlFyP7-mxxr7-9oepPgMki"/>
+</div>
+<div class="flex flex-col text-left leading-tight">
+<span class="text-xs font-bold text-white flex items-center gap-1.5">
+              Cow #PS1024 <span class="text-[11px] font-semibold text-emerald-300">(ಗೌರಿ • Gauri)</span>
+</span>
+<span class="text-[10px] text-zinc-300 font-medium">
+              Gir Cow • Female • 4 yrs • Dairy Batch A
+            </span>
+</div>
+</div>
+<span class="text-[10px] font-semibold px-2 py-0.5 bg-emerald-950/80 text-emerald-300 border border-emerald-500/40 rounded-md">
+          Live Tag ID
+        </span>
+</div>
+</header>
+<!-- END: HeaderSection -->
+<!-- BEGIN: ViewfinderOverlaySection -->
+<section class="relative z-10 flex-1 flex flex-col justify-between px-4 py-2 pointer-events-none" data-purpose="ai-viewfinder-overlay">
+<!-- Top Instruction Banner Inside Camera Frame -->
+<div class="flex flex-col items-center justify-center gap-1 pt-1">
+<div class="pointer-events-auto bg-black/70 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-emerald-500/40 shadow-lg text-center flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+<p class="text-xs font-bold text-white sun-shadow">
+            Show the whole animal • <span class="font-normal text-emerald-200 text-[11px]">ಇಡೀ ಪ್ರಾಣಿಯನ್ನು ಚೌಕಟ್ಟಿನಲ್ಲಿ ಇರಿಸಿ</span>
+</p>
+</div>
+<!-- Real-Time Lighting & Stability Badges -->
+<div class="flex items-center gap-2 text-[11px] font-semibold text-white/90">
+<span class="bg-black/60 backdrop-blur-sm px-2 py-0.5 rounded-full border border-white/20 flex items-center gap-1 text-emerald-300">
+<svg class="w-3 h-3 text-emerald-400" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fill-rule="evenodd"></path>
+</svg>
+            Good Sunlight
+          </span>
+<span class="bg-black/60 backdrop-blur-sm px-2 py-0.5 rounded-full border border-white/20 flex items-center gap-1 text-emerald-300">
+<svg class="w-3 h-3 text-emerald-400" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" fill-rule="evenodd"></path>
+</svg>
+            Sensor Stable
+          </span>
+</div>
+</div>
+<!-- Augmented Optical Framing Reticles around Gir Cow -->
+<div class="relative w-full aspect-[4/5] mx-auto my-auto flex items-center justify-center" data-purpose="bounding-box-ai">
+<!-- Animated Holographic Scanner Line -->
+<div class="absolute inset-x-4 h-[2px] bg-gradient-to-r from-transparent via-emerald-400 to-transparent shadow-glow-emerald opacity-75 animate-scan-line pointer-events-none"></div>
+<!-- Four Corner Framing Reticles -->
+<div class="absolute inset-2 pointer-events-none border border-emerald-400/25 rounded-2xl">
+<!-- Top Left -->
+<div class="absolute -top-1 -left-1 w-6 h-6 border-t-4 border-l-4 border-emerald-400 rounded-tl-xl shadow-glow-emerald"></div>
+<!-- Top Right -->
+<div class="absolute -top-1 -right-1 w-6 h-6 border-t-4 border-r-4 border-emerald-400 rounded-tr-xl shadow-glow-emerald"></div>
+<!-- Bottom Left -->
+<div class="absolute -bottom-1 -left-1 w-6 h-6 border-b-4 border-l-4 border-emerald-400 rounded-bl-xl shadow-glow-emerald"></div>
+<!-- Bottom Right -->
+<div class="absolute -bottom-1 -right-1 w-6 h-6 border-b-4 border-r-4 border-emerald-400 rounded-br-xl shadow-glow-emerald"></div>
+<!-- Central Grid Rule-of-Thirds Crosshairs -->
+<div class="absolute inset-0 grid grid-cols-3 grid-rows-3 pointer-events-none opacity-25">
+<div class="border-r border-b border-white"></div>
+<div class="border-r border-b border-white"></div>
+<div class="border-b border-white"></div>
+<div class="border-r border-b border-white"></div>
+<div class="border-r border-b border-white"></div>
+<div class="border-b border-white"></div>
+<div class="border-r border-white"></div>
+<div class="border-r border-white"></div>
+<div></div>
+</div>
+</div>
+<!-- AI Cow Detection Pill -->
+<div class="absolute bottom-4 pointer-events-auto bg-black/75 backdrop-blur-md border border-emerald-400/60 px-3 py-1 rounded-full flex items-center gap-2 shadow-lg">
+<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+<span class="text-xs font-bold text-emerald-300 tracking-wide uppercase">Gir Cow Detected (98.4%)</span>
+<span class="text-[10px] text-zinc-300">| Vitals Normal</span>
+</div>
+</div>
+<!-- Live Reassurance Banner: Quality Check Passed -->
+<div class="pointer-events-auto bg-black/80 backdrop-blur-md rounded-2xl p-2.5 border border-emerald-500/30 shadow-2xl mx-1 mb-1" data-purpose="quality-check-card">
+<div class="flex items-center justify-between border-b border-white/10 pb-1.5 mb-1.5">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-emerald-400"></div>
+<span class="text-[11px] font-bold text-white tracking-wide">Photo Quality Check / ಗುಣಮಟ್ಟ ಪರೀಕ್ಷೆ</span>
+</div>
+<span class="text-[10px] font-bold text-emerald-300 uppercase tracking-wider bg-emerald-950/90 px-2 py-0.5 rounded border border-emerald-500/40">
+            ● Ready to Capture
+          </span>
+</div>
+<!-- 3 Badges In A Row -->
+<div class="grid grid-cols-3 gap-1.5 text-center text-[10px] font-semibold">
+<div class="bg-white/5 rounded-lg py-1 px-1 border border-white/10 text-emerald-300 flex items-center justify-center gap-1">
+<svg class="w-3 h-3 text-emerald-400 flex-shrink-0" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path>
+</svg>
+<span>Full Profile</span>
+</div>
+<div class="bg-white/5 rounded-lg py-1 px-1 border border-white/10 text-emerald-300 flex items-center justify-center gap-1">
+<svg class="w-3 h-3 text-emerald-400 flex-shrink-0" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path>
+</svg>
+<span>Bright Daylight</span>
+</div>
+<div class="bg-white/5 rounded-lg py-1 px-1 border border-white/10 text-emerald-300 flex items-center justify-center gap-1">
+<svg class="w-3 h-3 text-emerald-400 flex-shrink-0" fill="currentColor" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path>
+</svg>
+<span>Sharp Focus</span>
+</div>
+</div>
+</div>
+</section>
+<!-- END: ViewfinderOverlaySection -->
+<!-- BEGIN: BottomDeckControls -->
+<footer class="relative z-20 bg-gradient-to-t from-black via-black/95 to-black/80 backdrop-blur-xl pt-2 pb-5 px-3 flex flex-col gap-2.5 border-t border-white/10 shadow-2xl" data-purpose="shutter-and-flow-controls">
+<!-- Sequence Progress Carousel Header -->
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-1.5">
+<span class="text-[11px] font-bold text-white tracking-wide">3 of 7 Photos Captured</span>
+<span class="text-[10px] text-zinc-400">(3 ಕಡ್ಡಾಯ ಫೋಟೋಗಳು)</span>
+</div>
+<span class="text-[10px] font-semibold text-emerald-400 uppercase tracking-wider">
+          Mandatory: 3 • Optional: 4
+        </span>
+</div>
+<!-- Horizontal Sequence Carousel -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 px-0.5" data-purpose="photos-checklist-carousel">
+<!-- Item 1: Done -->
+<div class="flex-shrink-0 flex items-center gap-1.5 bg-emerald-950/80 border border-emerald-500/50 rounded-xl px-2.5 py-1.5">
+<div class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px] font-black shadow-sm">
+            ✓
+          </div>
+<div class="flex flex-col text-left">
+<span class="text-[11px] font-bold text-white leading-none">1. Whole Body</span>
+<span class="text-[9px] text-emerald-300 mt-0.5">ಪೂರ್ಣ ದೇಹ (Captured)</span>
+</div>
+</div>
+<!-- Item 2: Current Active Target -->
+<div class="flex-shrink-0 flex items-center gap-2 bg-gradient-to-r from-emerald-600/90 to-brand-700 rounded-xl px-3 py-1.5 border border-emerald-300 shadow-glow-emerald animate-pulse-subtle">
+<div class="w-5 h-5 rounded-full bg-white text-emerald-800 flex items-center justify-center text-[10px] font-black">
+            2
+          </div>
+<div class="flex flex-col text-left">
+<span class="text-[11px] font-extrabold text-white leading-none">Next: Face &amp; Eyes</span>
+<span class="text-[9px] text-emerald-100 mt-0.5">ಮುಖ ಮತ್ತು ಕಣ್ಣುಗಳು</span>
+</div>
+</div>
+<!-- Item 3: Done -->
+<div class="flex-shrink-0 flex items-center gap-1.5 bg-emerald-950/80 border border-emerald-500/50 rounded-xl px-2.5 py-1.5">
+<div class="w-5 h-5 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px] font-black shadow-sm">
+            ✓
+          </div>
+<div class="flex flex-col text-left">
+<span class="text-[11px] font-bold text-white leading-none">3. Muzzle</span>
+<span class="text-[9px] text-emerald-300 mt-0.5">ಮೂಗು / ಬಾಯಿ</span>
+</div>
+</div>
+<!-- Item 4: Pending -->
+<div class="flex-shrink-0 flex items-center gap-1.5 bg-white/10 border border-white/10 rounded-xl px-2.5 py-1.5 opacity-75">
+<div class="w-5 h-5 rounded-full bg-white/20 text-white flex items-center justify-center text-[10px] font-bold">
+            4
+          </div>
+<div class="flex flex-col text-left">
+<span class="text-[11px] font-medium text-zinc-200 leading-none">Skin &amp; Coat</span>
+<span class="text-[9px] text-zinc-400 mt-0.5">ಚರ್ಮದ ಸ್ಥಿತಿ</span>
+</div>
+</div>
+<!-- Item 5: Pending -->
+<div class="flex-shrink-0 flex items-center gap-1.5 bg-white/10 border border-white/10 rounded-xl px-2.5 py-1.5 opacity-75">
+<div class="w-5 h-5 rounded-full bg-white/20 text-white flex items-center justify-center text-[10px] font-bold">
+            5
+          </div>
+<div class="flex flex-col text-left">
+<span class="text-[11px] font-medium text-zinc-200 leading-none">Hooves &amp; Legs</span>
+<span class="text-[9px] text-zinc-400 mt-0.5">ಕಾಲು ಮತ್ತು ಗೊರಸು</span>
+</div>
+</div>
+<!-- Item 6: Optional -->
+<div class="flex-shrink-0 flex items-center gap-1.5 bg-white/5 border border-dashed border-white/20 rounded-xl px-2.5 py-1.5 opacity-60">
+<div class="w-5 h-5 rounded-full bg-white/10 text-white/70 flex items-center justify-center text-[10px] font-medium">
+            +
+          </div>
+<div class="flex flex-col text-left">
+<span class="text-[11px] font-medium text-zinc-300 leading-none">Wound/Swelling</span>
+<span class="text-[9px] text-zinc-400 mt-0.5">ಗಾಯ (ಐಚ್ಛಿಕ)</span>
+</div>
+</div>
+</div>
+<!-- Shutter Row: Gallery | Main Shutter | Flash & Voice Guidance -->
+<div class="flex items-center justify-around pt-1 px-2" data-purpose="shutter-row">
+<!-- Gallery Preview Button -->
+<button aria-label="Open Gallery" class="flex flex-col items-center gap-1 group active:scale-95 transition-transform" type="button">
+<div class="relative w-12 h-12 rounded-xl overflow-hidden border-2 border-emerald-400/80 shadow-md">
+<img alt="Recent Capture Thumbnail" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs_Nxs9_JFC4KEC7avbAARCVZ66lfoDtNqRUx3K5o8P-gi6wbX1qJJY9CbWCo6Ye3yvG7EDQxRCtRhK2jJgcnPzUCfvfSKeh_fINNYdqQuqAWVf4PiinAAq2qO-E8xwfpL56RzEKqfB2R1b77V_H4Fml8vh-PFsbqauXqk5TJDUrViX24HstYLWhU2qaDqh6891GZ4bmvHcwqFDbJuicLHUHedmJnps58cYVR_n1jEdKV4Cb01XL425A"/>
+<span class="absolute bottom-0 right-0 bg-emerald-600 text-white text-[9px] font-bold px-1 rounded-tl">3</span>
+</div>
+<span class="text-[10px] font-bold text-zinc-300 group-hover:text-white">ಗ್ಯಾಲರಿ</span>
+</button>
+<!-- Huge Tactile Shutter Button (Centerpiece) -->
+<div class="flex flex-col items-center" data-purpose="shutter-button-wrapper">
+<button aria-label="Capture Photo" class="relative w-[76px] h-[76px] rounded-full bg-white/20 flex items-center justify-center p-1 shadow-glow-shutter active:scale-90 transition-all duration-150 group" type="button">
+<!-- Outer Ring -->
+<div class="absolute inset-0 rounded-full border-2 border-emerald-400/90 group-hover:border-emerald-300"></div>
+<!-- Middle Gap -->
+<div class="w-full h-full rounded-full bg-black/40 flex items-center justify-center">
+<!-- Tactile Core Button -->
+<div class="w-[60px] h-[60px] rounded-full bg-gradient-to-tr from-emerald-600 to-emerald-400 group-hover:from-emerald-500 group-hover:to-emerald-300 shadow-inner flex items-center justify-center">
+<div class="w-5 h-5 rounded-full bg-white/90 shadow-sm"></div>
+</div>
+</div>
+</button>
+<span class="text-[10px] font-extrabold text-emerald-400 mt-1 uppercase tracking-wider sun-shadow">
+            Tap to Capture
+          </span>
+</div>
+<!-- Flash & Voice Helper Controls -->
+<div class="flex flex-col items-center gap-2">
+<!-- Voice Guidance Trigger -->
+<button aria-label="Audio Guidance" class="w-10 h-10 rounded-full bg-white/15 border border-white/20 active:bg-white/30 flex items-center justify-center text-amber-300 shadow-md" type="button">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<span class="text-[9px] font-semibold text-zinc-300">ಸಹಾಯ (Voice)</span>
+</div>
+</div>
+<!-- Voice Assistant Prompt Pill & Continue Flow CTA -->
+<div class="flex flex-col gap-1.5 mt-0.5">
+<!-- Pashu Sakhi Voice Helper Pill -->
+<div class="bg-emerald-950/70 border border-emerald-500/40 rounded-xl px-3 py-1.5 flex items-center justify-between text-xs">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-emerald-500/30 flex items-center justify-center text-emerald-300 flex-shrink-0">
+<svg class="w-3.5 h-3.5 text-emerald-400" fill="currentColor" viewbox="0 0 20 20">
+<path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"></path>
+</svg>
+</div>
+<p class="text-[11px] text-zinc-200">
+<strong class="text-emerald-300">Pashu Sakhi:</strong> "Focus on the cow's face and clear eyes"
+            </p>
+</div>
+<span class="text-[10px] text-amber-300 underline font-medium cursor-pointer">Listen</span>
+</div>
+<!-- Main Proceed CTA Button -->
+<div class="flex items-center gap-2">
+<!-- Continue Button -->
+<button class="flex-1 bg-gradient-to-r from-emerald-600 via-emerald-500 to-brand-600 active:opacity-90 hover:brightness-110 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 shadow-lg transition-all border border-emerald-400/40" type="button">
+<span class="text-xs tracking-wide">ಮುಂದುವರಿಯಿರಿ • CONTINUE</span>
+<span class="bg-black/30 text-[10px] px-2 py-0.5 rounded-full font-extrabold border border-white/20">3 Ready</span>
+<svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+</div>
+</footer>
+<!-- END: BottomDeckControls -->
+</main>
+<!-- END: MobileDeviceFrame -->
+</body></html>

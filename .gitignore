@@ -1,0 +1,46 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+*.apk
+*.aab
+local.properties
+.gradle/
+.kotlin/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.agents/
+.DS_Store
+Thumbs.db
+
+# ML
+*.pt
+*.pth
+*.onnx
+ml/data/
+ml/runs/
+ml/.venv/
+!backend/app/models/image_v1.onnx
+
+# Original UI prototype (kept locally, already rebuilt in mobile/)
+app files/

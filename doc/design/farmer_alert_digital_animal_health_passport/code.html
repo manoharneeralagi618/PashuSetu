@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#f8f9ff;}body{overscroll-behavior:none;font-family:'Plus Jakarta Sans',sans-serif;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-fixed-variant": "#003ea8", "tertiary-fixed": "#dbe1ff", "on-secondary": "#ffffff", "on-background": "#121c2a", "error": "#ba1a1a", "on-primary": "#ffffff", "on-error": "#ffffff", "primary-container": "#15803d", "secondary": "#006e2d", "tertiary": "#004cca", "secondary-fixed-dim": "#62df7d", "on-surface-variant": "#3f493f", "on-surface": "#121c2a", "surface-container-low": "#eff4ff", "primary-fixed": "#95f8a7", "inverse-on-surface": "#eaf1ff", "secondary-container": "#7cf994", "surface-container": "#e6eeff", "on-primary-fixed-variant": "#005323", "on-secondary-fixed": "#002109", "tertiary-container": "#2865ed", "surface-container-highest": "#d9e3f6", "on-tertiary": "#ffffff", "inverse-surface": "#27313f", "on-primary-container": "#d3ffd5", "surface-dim": "#d0dbed", "tertiary-fixed-dim": "#b4c5ff", "secondary-fixed": "#7ffc97", "surface": "#f8f9ff", "primary-fixed-dim": "#79db8d", "outline": "#6f7a6e", "on-primary-fixed": "#00210a", "primary": "#00652c", "inverse-primary": "#79db8d", "on-tertiary-fixed": "#00174b", "on-secondary-container": "#007230", "background": "#f8f9ff", "surface-bright": "#f8f9ff", "surface-variant": "#d9e3f6", "on-secondary-fixed-variant": "#005320", "outline-variant": "#becabc", "surface-container-lowest": "#ffffff", "on-tertiary-container": "#f2f2ff", "surface-container-high": "#dee9fc", "surface-tint": "#006d30", "on-error-container": "#93000a", "error-container": "#ffdad6" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin-tablet": "1.5rem", "margin": "1rem", "space-md": "1rem", "space-lg": "1.5rem", "space-xl": "2rem", "gutter-desktop": "1.5rem", "space-2xl": "3rem", "margin-desktop": "2.5rem" }, "fontFamily": { "label-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"] }, "fontSize": { "label-md": ["14px", { "lineHeight": "18px", "fontWeight": "600" }], "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg-mobile": ["22px", { "lineHeight": "28px", "fontWeight": "700" }], "display-lg-mobile": ["28px", { "lineHeight": "34px", "fontWeight": "700" }], "label-lg": ["16px", { "lineHeight": "20px", "fontWeight": "600" }], "display-lg": ["36px", { "lineHeight": "44px", "fontWeight": "700" }], "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }] } } } };</script></head><body class="bg-surface text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-4 flex items-center justify-between"><div class="flex items-center gap-2"><button aria-label="Navigation menu" class="w-11 h-11 flex items-center justify-center text-on-surface hover:bg-surface-container rounded-full transition-colors"><span class="material-symbols-outlined text-[24px]">menu</span></button><div class="flex items-center gap-2"><img alt="Brand logo. - Primary color: #15803d
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-md
+" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XMqyoXCcfv2nkHuQEe_oiTCHOXdfJthDS90-t7Vr_WZWTrodxz3g6j6YA_e_kqahQyDHhRzqRLEZqA4ujtMwSjsvdoR_F3prz8SCXX3if6vj-mLJE8EcMYkjpmXOqZkQUTIIEwX5NGz-pRwKLjS0QPdFRKZBvxeZwZl7PNGZPBdVZmw9mTDMYOd_XVJjezR4e_b_RaLWYL6WIbiQaS7a0F7M-rgfAbf1o30HGlFyP7-mxxr7-9oepPgMki"/><div class="flex flex-col"><span class="font-label-md text-label-md text-primary leading-none tracking-tight">PashuSetu</span><span class="font-label-sm text-[10px] leading-tight text-on-surface-variant">पशुसेतु • Alerts</span></div></div></div><div class="flex items-center gap-1"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-on-surface rounded-full hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute top-2 right-2 flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-error"></span></span></button><div class="flex items-center pl-1"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_1px_3px_rgba(22,101,52,0.12)]" src="https://lh3.googleusercontent.com/aida/AEtjO1Wl_9iHZTgdhMWm58ATv8aP4IOvzGc7Tekmv-K26Wr7dHRKkGtA2LZZIc2bbUYO-LqpOu08PdixNPCrdRizq2e5wbF2yzf2zDZzKCf1vKcYPTjYxEbmxrAYxkP13AlduwAxE7YC7Ljncf89NTdgrhaIXu8PdjITpC_NFas2pTrNSxIy8CjoZSnbFBG_J4YSs639Yyb3ac6YFOrUA9YTh7wKeoZDxHH_Z2WkExVN4oQNd8tlo5DxOFrmf55w"/></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full px-4 py-4 space-y-4">
+<!-- SECTION 1: Top Greeting & Language Switcher -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3 min-w-0">
+<img alt="Suresh Kumar portrait" class="w-12 h-12 rounded-full object-cover shadow-sm shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1Wl_9iHZTgdhMWm58ATv8aP4IOvzGc7Tekmv-K26Wr7dHRKkGtA2LZZIc2bbUYO-LqpOu08PdixNPCrdRizq2e5wbF2yzf2zDZzKCf1vKcYPTjYxEbmxrAYxkP13AlduwAxE7YC7Ljncf89NTdgrhaIXu8PdjITpC_NFas2pTrNSxIy8CjoZSnbFBG_J4YSs639Yyb3ac6YFOrUA9YTh7wKeoZDxHH_Z2WkExVN4oQNd8tlo5DxOFrmf55w"/>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<h1 class="font-headline-sm text-headline-sm text-on-surface truncate">Namaste, Suresh 👋</h1>
+<span class="font-label-sm text-label-sm text-primary">| ನಮಸ್ತೆ ಸುರೇಶ್</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Mandya Taluk, Nandi Hills • Farm #F-8842</p>
+</div>
+</div>
+<button aria-label="Listen audio overview" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary shrink-0 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[22px]">volume_up</span>
+</button>
+</div>
+<!-- Sync status pill -->
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-secondary">
+<span class="material-symbols-outlined text-[18px]">cloud_done</span>
+<span class="font-label-sm text-label-sm">Health data synced (Offline ready - ಸ್ವಯಂ ಉಳಿಸಲಾಗಿದೆ)</span>
+</div>
+<!-- Language Selector Pills -->
+<div class="flex items-center gap-2 pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant shrink-0">Language / ಭಾಷೆ:</span>
+<div class="flex items-center gap-1.5 overflow-x-auto py-0.5">
+<button class="h-8 px-3.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1 shrink-0">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>ಕನ್ನಡ</span>
+</button>
+<button class="h-8 px-3.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm shrink-0 hover:bg-surface-container-high transition-colors">
+          English
+        </button>
+<button class="h-8 px-3.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm shrink-0 hover:bg-surface-container-high transition-colors">
+          हिन्दी
+        </button>
+</div>
+</div>
+</div>
+<!-- SECTION 2: Important Precautionary Alert Card (Top Highlight) -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-md flex flex-col gap-3.5">
+<div class="flex items-center justify-between gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-error">warning</span>
+<span>ಗ್ರಾಮ ಮಟ್ಟದ ಆರೋಗ್ಯ ಎಚ್ಚರಿಕೆ • Advisory</span>
+</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Mandya East</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-snug">
+        Health Advisory Near Your Farm
+      </h2>
+<p class="font-label-md text-label-md text-primary mt-0.5">ನಿಮ್ಮ ಜಮೀನಿನ ಸಮೀಪ ಆರೋಗ್ಯ ಎಚ್ಚರಿಕೆ</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">explore</span>
+<span>Nandi Hills Area • 2 suspected reports nearby • Govt teams responding</span>
+</p>
+</div>
+<!-- Reassuring banner -->
+<div class="p-3 rounded-lg bg-surface-container-low flex items-start gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-secondary shrink-0 mt-0.5">verified_user</span>
+<div class="font-body-sm text-body-sm text-on-surface">
+<p class="font-label-md text-label-md text-secondary">Don't panic. This alert is precautionary.</p>
+<p class="text-on-surface-variant mt-0.5">It does not mean all animals are sick. (ಆತಂಕಪಡಬೇಡಿ: ಇದು ಗ್ರಾಮ ಮಟ್ಟದ ಮುನ್ನೆಚ್ಚರಿಕೆ ಮಾತ್ರ).</p>
+</div>
+</div>
+<!-- What You Should Do: 3 Visual touch cards -->
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-on-surface">What You Should Do / ನೀವು ಮಾಡಬೇಕಾದ ಕ್ರಮಗಳು:</span>
+<div class="grid grid-cols-1 gap-2">
+<div class="p-3 rounded-lg bg-surface-container flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-on-surface">1. Monitor Animals (ಪರಿಶೀಲಿಸಿ)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Fever, low appetite, skin lumps (ಜ್ವರ, ಗಂಟುಗಳು)</p>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-error shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">block</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-on-surface">2. Limit Grazing (ಚಲನವಲನ ಮಿತಿ)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Avoid cross-village pastures this week</p>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">medical_services</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-on-surface">3. Contact Paravet (ಪಶುವೈದ್ಯ ಸಂಪರ್ಕ)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Free govt checkup &amp; cold-chain testing</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Alert Action Buttons -->
+<div class="flex flex-col gap-2 pt-1">
+<button class="h-12 w-full rounded-lg bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-2 shadow-sm active:scale-98 transition-transform">
+<span class="material-symbols-outlined text-[22px]">call</span>
+<span>TALK TO LOCAL VET / ಪಶುವೈದ್ಯರೊಂದಿಗೆ ಮಾತನಾಡಿ</span>
+</button>
+<button class="h-11 w-full rounded-lg bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[20px] text-primary">mic</span>
+<span>Report by Voice / ಧ್ವನಿ ಮೂಲಕ ತಿಳಿಸಿ</span>
+</button>
+</div>
+</div>
+<!-- SECTION 3: My Animals Carousel / List -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between px-1">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">My Animals / ನನ್ನ ಜಾನುವಾರುಗಳು</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">3 Registered livestock in herd</p>
+</div>
+<button class="font-label-md text-label-md text-primary flex items-center gap-0.5">
+<span>+ Add</span>
+</button>
+</div>
+<!-- Animal Card 1: Gauri (Active Attention) -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-start gap-3">
+<img alt="Cow Gauri Gir breed" class="w-16 h-16 rounded-xl object-cover shrink-0 shadow-sm" src="https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Cow #PS1024 (Gauri)</span>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-[11px] shrink-0 font-bold">
+              🔴 VET ATTENTION
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Gir • Female • 4 yrs • RFID #1024</p>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="font-label-sm text-label-sm text-error">Lab Result Verified Today (ಪರಿಶೀಲನೆ)</span>
+</div>
+</div>
+</div>
+<button class="h-11 w-full rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-[18px] text-primary">badge</span>
+<span>Open Health Passport (ಪಾಸ್‌ಪೋರ್ಟ್ ನೋಡಿ) →</span>
+</button>
+</div>
+<!-- Animal Card 2: Lakshmi -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm flex items-center gap-3">
+<img alt="Cow Lakshmi Jersey breed" class="w-14 h-14 rounded-xl object-cover shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1XapBu6s3GQCqhLCgOXGgsaq-sxNj17rWEbUhCencqQZRCeDY9y3_A758NYF5yHLe0m9Gc2RuSlEJ8kvjgFnCIHiay_0tFrp3zeMdfF2d1aVHIOU18WqSgkBiLYlCSTnj2JQLxeZFqiOB2bpvFuf8ivg-kG09nkZBr4x-9r7sER1VxbECiU6WrbiuzzsyfjabgyUhBkUfpT9x09Tf7aGMEsL0T6J4bO40pW1wueV80_DI1wzHS7iemmdZVA"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Cow #PS1018 (Lakshmi)</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-[11px] shrink-0">
+            🟡 Monitor
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Jersey • Female • 5 yrs</p>
+<p class="font-label-sm text-[11px] text-on-surface-variant mt-0.5">Last checked 3 days ago • ನಿಗಾ ವಹಿಸಿ</p>
+</div>
+</div>
+<!-- Animal Card 3: Bheema -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm flex items-center gap-3">
+<img alt="Buffalo Bheema Murrah breed" class="w-14 h-14 rounded-xl object-cover shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1VgEenFfSHcQrv5QY1vm4OIfF_OWDu9zug7B74LBk9aYjCduMDiNEyAfJ9wZXq-7z_HNMc0OVcBxXhoZAH-D5YlWb60ZcogIDHGhn9Kf3IxWE_EukQcRw6VyRcLCVisjPdgRzZZF_e-VODnBmduh6NkVf0v-eRJfVicSnFQq486KZ-pwXbT6bk5F_vcTvR1tVd9WlT1J_wHz4jq35waJLm2Tlw48EZxNe4nVfH9oSnzqoD-sEG--HUsH63y"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Buffalo #PS1007 (Bheema)</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px] shrink-0 font-bold">
+            🟢 Healthy
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Murrah • Male • 3 yrs</p>
+<p class="font-label-sm text-[11px] text-secondary mt-0.5">Last checked 8 days ago • ಆರೋಗ್ಯವಾಗಿದೆ</p>
+</div>
+</div>
+</div>
+<!-- SECTION 4: Cow #PS1024 — Digital Animal Health Passport (Focal View) -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-md flex flex-col gap-4">
+<!-- Passport Top Banner -->
+<div class="bg-surface-container-high rounded-xl p-3.5 flex items-center gap-3.5">
+<img alt="Cow Gauri Gir breed close-up" class="w-16 h-16 rounded-xl object-cover shadow-sm shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1XKbFBAa4xazvxODSwa5GsEbZbm0GZswK9-Otyvh84gnkPSIJ2iKKWWExVJGwOJNCRfl0Fb-2UGRi9zlmSp34cgrM10TjbzyXCNc2YbYDVyA0nLWV_jsfM7EXogDP9Tbi35DZ5bMGeD-YB1-md-9Zg5GdOQKGELEozoqhtr7CsqH-PGgwsyejBUzleyGupCK3Xpm8Lna_VenX-FOxCxpnwEuuO7BnFs0eRcQB_G5pRT-OjUZWQz93fkDIzw"/>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Cow #PS1024 (Gauri)</span>
+<span class="material-symbols-outlined text-[20px] text-primary">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">RFID: #IN-KA-8842-1024</p>
+<div class="flex items-center gap-2 mt-1 flex-wrap font-label-sm text-label-sm text-on-surface">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest">Gir Cow</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest">4 Yrs</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest">Female</span>
+</div>
+</div>
+</div>
+<!-- Passport Status Badge -->
+<div class="px-3 py-2 rounded-lg bg-error-container text-on-error-container flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-error shrink-0">emergency_home</span>
+<div class="min-w-0">
+<p class="font-label-md text-label-md leading-tight">🔴 Veterinary Review &amp; Lab Confirmed</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">ಪಶುವೈದ್ಯರ ಪರಿಶೀಲನೆ ಹಾಗೂ ಲ್ಯಾಬ್ ದೃಢೀಕರಣ ಪೂರ್ಣಗೊಂಡಿದೆ</p>
+</div>
+</div>
+<!-- Health Event Progression Timeline -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface">Health Progression Timeline</h4>
+<span class="font-label-sm text-label-sm text-secondary">Live Track</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-low space-y-3.5">
+<!-- Event 1 -->
+<div class="flex items-start gap-2.5">
+<div class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center text-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">photo_camera</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface">AI Health Screening</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">12 Sep 08:30 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">High Risk 82/100 • Cutaneous nodule pattern detected</p>
+</div>
+</div>
+<!-- Event 2 -->
+<div class="flex items-start gap-2.5">
+<div class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">stethoscope</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface">Vet Review Requested</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">12 Sep 09:15 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dr. Anil Kumar assigned automatically</p>
+</div>
+</div>
+<!-- Event 3 -->
+<div class="flex items-start gap-2.5">
+<div class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center text-tertiary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">biotech</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface">Paravet Sample Collected</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">12 Sep 10:24 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Skin scab swab logged into cold-chain VTM box</p>
+</div>
+</div>
+<!-- Event 4 -->
+<div class="flex items-start gap-2.5">
+<div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center text-on-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold">Authoritative Lab Verification</span>
+<span class="font-label-sm text-[11px] text-primary font-bold">12 Sep 11:46 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">State Diagnostic Lab Bengaluru confirmed</p>
+</div>
+</div>
+<!-- Event 5 (NOW) -->
+<div class="flex items-start gap-2.5">
+<div class="w-7 h-7 rounded-full bg-error-container flex items-center justify-center text-error shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-error font-bold">NOW: Cluster Response Active</span>
+<span class="font-label-sm text-[11px] px-1.5 py-0.5 rounded bg-error text-on-error font-bold">ACTIVE</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Field monitoring team on-site in Nandi Hills</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Verified Laboratory Result Card -->
+<div class="p-3.5 rounded-xl bg-surface-container flex flex-col gap-3">
+<div class="flex items-center justify-between gap-1">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm flex items-center gap-1 shadow-sm font-bold">
+<span class="material-symbols-outlined text-[16px]">task_alt</span>
+<span>STATUTORY LAB RESULT VERIFIED</span>
+</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">ದೃಢೀಕೃತ ಲ್ಯಾಬ್ ಪರೀಕ್ಷಾ ಫಲಿತಾಂಶ</p>
+<div class="space-y-1.5 bg-surface-container-lowest p-3 rounded-lg">
+<div class="flex justify-between items-baseline">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Test Panel:</span>
+<span class="font-label-md text-label-md text-on-surface text-right">Infectious Skin Panel (RT-PCR)</span>
+</div>
+<div class="flex justify-between items-baseline">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Result:</span>
+<span class="font-label-md text-label-md text-error font-bold">POSITIVE (Capripoxvirus Target)</span>
+</div>
+<div class="flex justify-between items-baseline">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Verified By:</span>
+<span class="font-body-sm text-body-sm text-on-surface text-right">Dr. Priya Sharma, Bengaluru Lab</span>
+</div>
+<div class="flex justify-between items-baseline">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Timestamp:</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">12 Sep 2026, 11:46 AM IST</span>
+</div>
+</div>
+<!-- Critical Advisory Note -->
+<div class="p-3 rounded-lg bg-surface-container-lowest text-on-surface space-y-1">
+<div class="flex items-center gap-1.5 text-error font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">gpp_maybe</span>
+<span>Mandatory Health Protocol</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Dr. Anil Kumar will prescribe isolation &amp; treatment protocol. DO NOT administer unprescribed over-the-counter antibiotics.
+        </p>
+<p class="font-label-sm text-label-sm text-primary">
+          (ಸ್ವಯಂ ಚಿಕಿತ್ಸೆ ನೀಡಬೇಡಿ, ಪಶುವೈದ್ಯರ ಸಲಹೆ ಪಡೆಯಿರಿ).
+        </p>
+</div>
+<div class="flex flex-col gap-2 pt-1">
+<button class="h-12 w-full rounded-lg bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-2 shadow-sm active:scale-98 transition-transform">
+<span class="material-symbols-outlined text-[20px]">phone_in_talk</span>
+<span>CALL DR. ANIL KUMAR (ಪಶುವೈದ್ಯರಿಗೆ ಕರೆ)</span>
+</button>
+<button class="h-10 w-full rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-sm hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px] text-tertiary">description</span>
+<span>View Lab Certificate (ಪ್ರಮಾಣಪತ್ರ ನೋಡಿ)</span>
+</button>
+</div>
+</div>
+<!-- Why Was My Animal Checked? (Explanation Card) -->
+<div class="p-3.5 rounded-xl bg-surface-container-low space-y-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-primary">help_outline</span>
+<h5 class="font-label-lg text-label-lg text-on-surface">Why Was My Animal Checked?</h5>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">ಯಾಕೆ ತಪಾಸಣೆ?</span>
+</div>
+<div class="space-y-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Photos detected raised skin nodule lesions (ಗಂಟುಗಳು ಕಂಡುಬಂದವು)</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>High body temperature (104.2°F) recorded by Paravet</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Sudden drop in morning milk yield reported by Suresh</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>2 nearby suspected cases reported in Nandi Hills corridor</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">check_circle</span>
+<span>Confirmatory molecular test ordered to safeguard entire herd</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 5: Assigned Veterinary Officer & Village Field Unit -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3.5">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Your Dedicated Vet Support</h3>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px] font-bold">
+        ACTIVE NOW
+      </span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant -mt-2">ನಿಮ್ಮ ನಿಯೋಜಿತ ಪಶುವೈದ್ಯರು</p>
+<div class="flex items-center gap-3 p-3 rounded-xl bg-surface-container">
+<img alt="Dr Anil Kumar portrait" class="w-14 h-14 rounded-full object-cover shadow-sm shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1X9pi_ocNjRX8Dpva9HsYkrbMJgAxbavIx7GvDkeiQc2bvnJj8percCeR6I83fXYds2MDiTUvS3XV8Usr7A74aWKOyNEY-t4GRXdErVuYwuvHcpAr9hBsSKiZ8P5pNZbvMM5ssB-j0-Vwe7DWWgSidhC_49DlblZ_lSZWr9JymxJGpxIHic3_HCkyHPGAgM2-XH0EC2n1ZIQ4NJ3KR_uU0QchkaGev9yt82mYJlKXZmcYFBd6Z_DEVjnLjc"/>
+<div class="min-w-0 flex-1">
+<h4 class="font-label-lg text-label-lg text-on-surface truncate">Dr. Anil Kumar, B.V.Sc</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Veterinary Officer • Mandya V.H.</p>
+<p class="font-label-sm text-label-sm text-secondary mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">near_me</span>
+<span>2.4 km away • MVU North-04 deployed</span>
+</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<button class="h-12 rounded-lg bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-sm active:scale-98 transition-transform">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span>Call (1962)</span>
+</button>
+<button class="h-12 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[20px] text-secondary">chat</span>
+<span>Sakhi Message</span>
+</button>
+</div>
+</div>
+<!-- SECTION 6: Local Health Around Your Village (Anonymized Early-Warning Sentinel) -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Village Health Watch</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">ಗ್ರಾಮದ ಆರೋಗ್ಯ ಸ್ಥಿತಿ (Mandya-Nandi Cluster)</p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm font-semibold">
+        🟠 Increased Monitoring
+      </span>
+</div>
+<!-- Map Snippet Placeholder -->
+<div class="w-full h-36 bg-cover bg-center rounded-xl relative shadow-inner flex flex-col justify-end p-3" data-location="Nandi Hills, Karnataka, India" style="">
+<div class="p-2.5 rounded-lg bg-surface-container-lowest/95 backdrop-blur-sm shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-error">fmd_bad</span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">MVU-03 Active in Nandi Sector</span>
+</div>
+<span class="font-label-sm text-[11px] text-secondary font-bold">142 farms alerted</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      Government Veterinary Mobile Unit MVU-03 is active with preventive ring kits. Anonymized data safeguards farmer privacy.
+    </p>
+<button class="font-label-md text-label-md text-primary flex items-center gap-1 self-start">
+<span>View Anonymized Village Heatmap (ಗ್ರಾಮ ನಕ್ಷೆ)</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- SECTION 7: Vaccination & Preventive Alert -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">vaccines</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between gap-1">
+<h4 class="font-label-lg text-label-lg text-on-surface">Preventive Ring Vaccination</h4>
+<span class="font-label-sm text-label-sm text-error font-semibold">Due for Review</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">ಲಸಿಕೆ ಮಾಹಿತಿ • Mandya-Hosur belt</p>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      Special ring vaccination drive scheduled for Cow #PS1024 &amp; surrounding cattle. 200 booster doses allocated by District Animal Husbandry Office.
+    </p>
+<button class="h-11 w-full rounded-lg bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_month</span>
+<span>Check Herd Vaccination Schedule (ವೇಳಾಪಟ್ಟಿ ನೋಡಿ)</span>
+</button>
+</div>
+<!-- SECTION 8: Quick Action - 'Something Changed?' -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Something Changed?</h3>
+<p class="font-label-md text-label-md text-primary">ಹೊಸ ಲಕ್ಷಣಗಳು ಕಂಡುಬಂದಿವೆಯೇ?</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+        Notice new fever, limp, or skin nodules? Report immediately to safeguard your herd and village.
+      </p>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="h-20 rounded-xl bg-surface-container flex flex-col items-center justify-center gap-1.5 text-on-surface hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[26px] text-primary">photo_camera</span>
+<span class="font-label-sm text-label-sm text-center leading-tight">Take Photo<br/><span class="text-[10px] text-on-surface-variant">ಫೋಟೋ</span></span>
+</button>
+<button class="h-20 rounded-xl bg-surface-container flex flex-col items-center justify-center gap-1.5 text-on-surface hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[26px] text-primary">mic</span>
+<span class="font-label-sm text-label-sm text-center leading-tight">Voice Note<br/><span class="text-[10px] text-on-surface-variant">ಧ್ವನಿ ರೆಕಾರ್ಡ್</span></span>
+</button>
+<button class="h-20 rounded-xl bg-surface-container flex flex-col items-center justify-center gap-1.5 text-on-surface hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[26px] text-secondary">edit_note</span>
+<span class="font-label-sm text-label-sm text-center leading-tight">Type Details<br/><span class="text-[10px] text-on-surface-variant">ದಾಖಲಿಸಿ</span></span>
+</button>
+</div>
+</div>
+<!-- SECTION 9: Offline Edge Support & Emergency Help -->
+<div class="space-y-2.5 pb-2">
+<!-- Offline Edge Status -->
+<div class="p-3 rounded-lg bg-surface-container-low flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[20px] text-secondary shrink-0">offline_pin</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="font-label-md text-on-surface">SQLite Edge Active:</strong> No internet? Your report is safely stored offline and will auto-upload when signal returns.
+      </p>
+</div>
+<!-- Emergency Vet Help Callout -->
+<div class="p-4 rounded-xl bg-error-container text-on-error-container flex flex-col gap-2.5 shadow-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[24px] text-error shrink-0">crisis_alert</span>
+<span class="font-label-lg text-label-lg font-bold">24x7 Critical Distress Helpline</span>
+</div>
+<p class="font-body-sm text-body-sm">
+        Animal recumbent, unable to stand, or in severe distress? Call Karnataka State Veterinary Emergency response immediately:
+      </p>
+<a class="h-12 w-full rounded-lg bg-error text-on-error font-label-md text-label-md flex items-center justify-center gap-2 shadow-sm active:scale-98 transition-transform" href="tel:1962">
+<span class="material-symbols-outlined text-[22px]">phone_forwarded</span>
+<span>CALL TOLL-FREE: 1962 (ತುರ್ತು ಸಹಾಯವಾಣಿ)</span>
+</a>
+</div>
+</div>
+</div></main><aside class="fixed right-4 bottom-24 z-40 pb-safe"><button aria-label="Voice triage assistant in Kannada and English" class="h-14 px-4 bg-primary text-on-primary rounded-full shadow-[0_4px_12px_rgba(21,128,61,0.28)] flex items-center gap-2.5 active:scale-95 transition-transform"><span class="material-symbols-outlined text-[24px]">mic</span><span class="font-label-md text-label-md tracking-wide">ಧ್ವನಿ / Voice</span></button></aside><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-1"><a class="flex flex-col items-center justify-center w-14 h-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">cottage</span><span class="font-label-sm text-[11px] leading-tight mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center w-14 h-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="my-animals" href="#"><span class="material-symbols-outlined text-[22px]">pets</span><span class="font-label-sm text-[11px] leading-tight mt-0.5">Animals</span></a><a class="flex flex-col items-center justify-center w-14 h-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="health" href="#"><span class="material-symbols-outlined text-[22px]">cardiology</span><span class="font-label-sm text-[11px] leading-tight mt-0.5">Health</span></a><a aria-current="page" class="relative flex flex-col items-center justify-center w-14 h-full transition-colors text-primary font-bold" data-path="alerts" href="#"><span class="material-symbols-outlined text-[22px]">crisis_alert</span><span class="absolute top-2 right-3 w-2 h-2 rounded-full bg-error"></span><span class="font-label-sm text-[11px] leading-tight mt-0.5">Alerts</span></a><a class="flex flex-col items-center justify-center w-14 h-full text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[22px]">account_circle</span><span class="font-label-sm text-[11px] leading-tight mt-0.5">Profile</span></a></div></nav></body></html>

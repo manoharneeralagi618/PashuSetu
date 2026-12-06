@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"error-container":"#ffdad6","on-surface-variant":"#3f493f","surface-tint":"#006d30","outline-variant":"#becabc","tertiary-fixed-dim":"#b4c5ff","primary-fixed":"#95f8a7","tertiary":"#004cca","on-tertiary-fixed-variant":"#003ea8","surface-bright":"#f8f9ff","primary":"#00652c","on-primary-fixed":"#00210a","surface-container-highest":"#d9e3f6","secondary":"#006e2d","tertiary-fixed":"#dbe1ff","on-secondary":"#ffffff","primary-container":"#15803d","surface-dim":"#d0dbed","error":"#ba1a1a","on-primary-container":"#d3ffd5","on-secondary-fixed-variant":"#005320","primary-fixed-dim":"#79db8d","on-tertiary-container":"#f2f2ff","surface-container-low":"#eff4ff","secondary-fixed":"#7ffc97","on-background":"#121c2a","inverse-primary":"#79db8d","surface-container":"#e6eeff","inverse-surface":"#27313f","on-primary":"#ffffff","on-secondary-fixed":"#002109","secondary-container":"#7cf994","on-error":"#ffffff","on-error-container":"#93000a","inverse-on-surface":"#eaf1ff","on-primary-fixed-variant":"#005323","on-secondary-container":"#007230","on-surface":"#121c2a","outline":"#6f7a6e","secondary-fixed-dim":"#62df7d","on-tertiary":"#ffffff","surface-variant":"#d9e3f6","background":"#f8f9ff","surface":"#f8f9ff","on-tertiary-fixed":"#00174b","surface-container-lowest":"#ffffff","tertiary-container":"#2865ed","surface-container-high":"#dee9fc"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1rem","margin-tablet":"1.5rem","margin-desktop":"2.5rem","margin":"1rem","gutter-desktop":"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem","space-xl":"2rem","space-lg":"1.5rem","space-2xl":"3rem","gutter":"1rem"},"fontFamily":{"headline-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"display-lg-mobile":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"]},"fontSize":{"headline-md":["20px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg-mobile":["22px",{"lineHeight":"28px","fontWeight":"700"}],"label-sm":["12px",{"lineHeight":"16px","fontWeight":"600"}],"display-lg-mobile":["28px",{"lineHeight":"34px","fontWeight":"700"}],"headline-sm":["18px",{"lineHeight":"26px","fontWeight":"600"}],"display-lg":["36px",{"lineHeight":"44px","fontWeight":"700"}],"label-md":["14px",{"lineHeight":"18px","fontWeight":"600"}],"label-lg":["16px",{"lineHeight":"20px","fontWeight":"600"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}}</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm bg-surface-container-low"><div class="w-9 h-9 rounded-lg bg-primary flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[20px]">health_and_safety</span></div><div class="flex flex-col"><span class="font-label-lg text-label-lg text-primary tracking-tight">पशुसेतु PashuSetu</span><span class="font-label-sm text-label-sm text-on-surface-variant">Livestock Surveillance Grid</span></div></div><div class="px-space-md py-space-sm"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant px-space-xs">Operations Desk</span></div><nav class="flex flex-col gap-space-xs px-space-sm" data-active-classes="bg-primary-container text-on-primary font-label-md text-label-md"><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-on-surface transition-all" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Overview</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-on-surface transition-all" data-path="cases" href="#"><span class="material-symbols-outlined text-[20px]">assignment</span><span>Cases</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-on-surface transition-all" data-path="disease-surveillance" href="#"><span class="material-symbols-outlined text-[20px]">coronavirus</span><span>Disease Surveillance</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-on-surface transition-all" data-path="live-map" href="#"><span class="material-symbols-outlined text-[20px]">map</span><span>Live Map</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-lg transition-all bg-primary-container text-on-primary font-label-md text-label-md" data-path="response-center" href="#"><span class="material-symbols-outlined text-[20px]">emergency_home</span><span>Response Center</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-on-surface transition-all" data-path="field-teams" href="#"><span class="material-symbols-outlined text-[20px]">group</span><span>Field Teams</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-on-surface transition-all" data-path="laboratories" href="#"><span class="material-symbols-outlined text-[20px]">chips</span><span>Laboratories</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-on-surface transition-all" data-path="vaccination" href="#"><span class="material-symbols-outlined text-[20px]">vaccines</span><span>Vaccination</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-on-surface transition-all" data-path="farmer-alerts" href="#"><span class="material-symbols-outlined text-[20px]">campaign</span><span>Farmer Alerts</span></a><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-on-surface transition-all" data-path="reports" href="#"><span class="material-symbols-outlined text-[20px]">monitoring</span><span>Reports</span></a></nav></div><div class="p-space-sm"><a class="flex items-center gap-space-sm px-space-sm py-2.5 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container hover:text-on-surface transition-all" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span>Settings</span></a><div class="mt-space-xs p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface font-semibold">State Node: UP-NW</span><span class="font-label-sm text-label-sm text-on-surface-variant">Sync: Live (4s ago)</span></div><span class="h-2.5 w-2.5 rounded-full bg-primary"></span></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md"><span class="text-on-surface-variant">Department of AH &amp; Dairying</span><span class="material-symbols-outlined text-[16px]">chevron_right</span><span class="text-on-surface font-semibold">National Disease Control Programme</span></div><div class="h-4 w-[1px] bg-outline-variant"></div><div class="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-secondary-fixed/40 text-on-secondary-fixed-variant font-label-sm text-label-sm"><span class="h-2 w-2 rounded-full bg-secondary animate-pulse"></span><span>Surveillance Grid: DEFCON 2 (Elevated)</span></div></div><div class="flex items-center gap-space-md"><button class="h-10 px-space-sm rounded-lg bg-error text-on-error flex items-center gap-space-xs font-label-md text-label-md hover:bg-error/90 transition-colors shadow-sm" type="button"><span class="material-symbols-outlined text-[18px]">e911_emergency</span><span>Epidemic SOS Alert</span></button><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="h-6 w-[1px] bg-outline-variant"></div><div class="flex items-center gap-space-sm"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1VrkAtzKz9QWWdSL4jtNZQdu0-ZE159caCyOq4cDOrcU243SthdW8EB2qrIRCjBRwnf1fGCiEgwiI5ezH1Qu_imxLVCw5SK4hlLMX0nSMgazOLcs0nGi6yZFRaCPjBu9x8zGldXzZ9n3ujdiKvLY7vSuiTp7JFt_5YKCIMnsY1ocr2Im0SBKGJsPBwjn97C_uPr08WWiAGhaRAEZUElzMAV2JcZXsflefcIxzy5cwvcqaYLWTZhj3KmjU4"/><div class="flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-tight">Dr. Meera Rao</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">District AH Officer, Meerut</span></div></div></div></header><main class="relative pt-16 w-full px-space-lg bg-background min-h-screen"><div class="flex flex-col w-full gap-space-md pb-space-2xl">
+<!-- TOP BANNER & STAGED WORKFLOW -->
+<div class="flex flex-col gap-space-sm">
+<!-- Situation Alert Banner -->
+<div class="w-full rounded-xl bg-surface-container-lowest shadow-sm p-space-md flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-error/10 text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[28px]">crisis_alert</span>
+</div>
+<div class="flex flex-col">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">EMERGING DISEASE CLUSTER — RESPONSE REQUIRED</span>
+<span class="px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm uppercase tracking-wide">Priority: HIGH</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+            Nandi Hills &amp; Hosur Perimeter, Karnataka • 3 related cases • 1 verified RT-PCR • 2 suspected • 2 gram panchayats
+          </p>
+<div class="flex items-center gap-space-xs text-outline font-label-sm text-label-sm mt-1">
+<span class="material-symbols-outlined text-[15px]">verified_user</span>
+<span>Decision-support mode: Statutory containment actions require District AH Officer authorization (DAHO Dr. Meera Rao).</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<button class="h-10 px-space-md rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">folder_open</span>
+<span>Surveillance Dossier</span>
+</button>
+<button class="h-10 px-space-md rounded-lg bg-surface-container-low hover:bg-surface-container text-tertiary font-label-md text-label-md flex items-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">share_location</span>
+<span>Broadcast Channel</span>
+</button>
+</div>
+</div>
+<!-- 6-Stage Response Progress Stepper -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-sm px-space-lg py-space-sm">
+<div class="grid grid-cols-2 md:grid-cols-6 gap-space-sm items-center">
+<!-- Step 1 -->
+<div class="flex items-center gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-primary/15 text-primary flex items-center justify-center font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface truncate">1. Detect</span>
+<span class="font-label-sm text-label-sm text-outline truncate text-[11px]">10 Sep • Sensor AI</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex items-center gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-primary/15 text-primary flex items-center justify-center font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface truncate">2. Verify</span>
+<span class="font-label-sm text-label-sm text-outline truncate text-[11px]">12 Sep 11:46 AM</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex items-center gap-space-sm">
+<div class="w-7 h-7 rounded-full bg-primary/15 text-primary flex items-center justify-center font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface truncate">3. Assess</span>
+<span class="font-label-sm text-label-sm text-outline truncate text-[11px]">Cluster Flagged</span>
+</div>
+</div>
+<!-- Step 4 Active -->
+<div class="flex items-center gap-space-sm bg-primary-container/10 px-space-xs py-1 rounded-lg">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-sm text-label-sm font-bold shadow-sm animate-pulse">
+<span>4</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-primary font-bold truncate">4. Respond</span>
+<span class="font-label-sm text-label-sm text-primary truncate text-[11px]">Active Triage</span>
+</div>
+</div>
+<!-- Step 5 -->
+<div class="flex items-center gap-space-sm opacity-70">
+<div class="w-7 h-7 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">pending_actions</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">5. Contain</span>
+<span class="font-label-sm text-label-sm text-outline truncate text-[11px]">Officer Sign-off</span>
+</div>
+</div>
+<!-- Step 6 -->
+<div class="flex items-center gap-space-sm opacity-50">
+<div class="w-7 h-7 rounded-full bg-surface-container text-outline flex items-center justify-center font-label-sm text-label-sm">
+<span>6</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-outline truncate">6. Monitor</span>
+<span class="font-label-sm text-label-sm text-outline truncate text-[11px]">Post-Containment</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 60/40 SPLIT WORKSPACE -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT COLUMN (60% WIDTH) - MAP & TIMELINE -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Map Container Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<!-- Map Header & Layer Selectors -->
+<div class="p-space-md flex flex-col gap-space-sm bg-surface-container-lowest">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">radar</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Priority Response Zone — 10 km Perimeter</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Nandi Hills / Devanahalli Sector • Lat 13.3702° N, Long 77.6835° E</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="px-2 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Zoom: 1:25,000</span>
+<button class="p-1.5 rounded-lg hover:bg-surface-container text-on-surface-variant" title="Recenter View" type="button">
+<span class="material-symbols-outlined text-[18px]">my_location</span>
+</button>
+<button class="p-1.5 rounded-lg hover:bg-surface-container text-on-surface-variant" title="Layers Config" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Layer Pills -->
+<div class="flex flex-wrap gap-space-xs pt-1">
+<button class="px-2.5 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm flex items-center gap-1 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[14px]">check</span>
+<span>Disease Cases (3)</span>
+</button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm flex items-center gap-1 hover:bg-surface-container-high" type="button">
+<span class="material-symbols-outlined text-[14px]">check</span>
+<span>142 Farms</span>
+</button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm flex items-center gap-1 hover:bg-surface-container-high" type="button">
+<span class="material-symbols-outlined text-[14px]">check</span>
+<span>Vet Clinics</span>
+</button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm flex items-center gap-1 hover:bg-surface-container-high" type="button">
+<span class="material-symbols-outlined text-[14px]">check</span>
+<span>Diagnostic Labs</span>
+</button>
+<button class="px-2.5 py-1 rounded-full bg-secondary-fixed/40 text-on-secondary-fixed-variant font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">check</span>
+<span>Ring Vaccine Buffer</span>
+</button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm flex items-center gap-1 hover:bg-surface-container-high" type="button">
+<span class="material-symbols-outlined text-[14px]">near_me</span>
+<span>Field Teams (3)</span>
+</button>
+</div>
+</div>
+<!-- Geospatial Visualization Map Canvas -->
+<div class="relative w-full h-[450px] bg-surface-container-low overflow-hidden select-none">
+<!-- Background SVG Vector Grid with GIS Topo styling -->
+<svg class="absolute inset-0 w-full h-full" preserveaspectratio="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="grid-pattern" patternunits="userSpaceOnUse" width="40">
+<path class="text-surface-container-highest/60" d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="0.8"></path>
+</pattern>
+<radialgradient cx="50%" cy="50%" id="containment-glow" r="50%">
+<stop offset="0%" stop-color="#ba1a1a" stop-opacity="0.12"></stop>
+<stop offset="70%" stop-color="#ba1a1a" stop-opacity="0.04"></stop>
+<stop offset="100%" stop-color="#ba1a1a" stop-opacity="0"></stop>
+</radialgradient>
+<radialgradient cx="50%" cy="50%" id="ring-vaccine-glow" r="50%">
+<stop offset="65%" stop-color="#00652c" stop-opacity="0"></stop>
+<stop offset="85%" stop-color="#00652c" stop-opacity="0.18"></stop>
+<stop offset="100%" stop-color="#00652c" stop-opacity="0.03"></stop>
+</radialgradient>
+</defs>
+<!-- Coordinate Grid Fill -->
+<rect fill="url(#grid-pattern)" height="100%" width="100%"></rect>
+<!-- Topo / Corridor Contours -->
+<path d="M -50 180 Q 200 120 380 230 T 800 210" fill="none" stroke="#d9e3f6" stroke-linecap="round" stroke-width="4"></path>
+<path d="M 120 450 Q 260 300 450 240 T 700 80" fill="none" stroke="#d0dbed" stroke-dasharray="6,4" stroke-width="3"></path>
+<!-- Road SH-9 (State Highway Corridor intersecting cattle haat) -->
+<path d="M 50 380 L 220 280 L 390 220 L 520 180 L 750 90" fill="none" stroke="#becabc" stroke-width="2.5"></path>
+<path d="M 390 220 L 460 340 L 560 420" fill="none" stroke="#becabc" stroke-dasharray="4,3" stroke-width="1.8"></path>
+<!-- 10 KM Containment Ring Buffer -->
+<circle cx="390" cy="220" fill="url(#containment-glow)" r="170" stroke="#ba1a1a" stroke-dasharray="5,3" stroke-width="1.5"></circle>
+<!-- 5 KM Ring Vaccination Buffer -->
+<circle cx="390" cy="220" fill="url(#ring-vaccine-glow)" r="95" stroke="#00652c" stroke-width="2"></circle>
+<!-- Minor Livestock Holdings (dots scattered across zone) -->
+<circle class="fill-outline/40" cx="310" cy="180" r="2.5"></circle>
+<circle class="fill-outline/40" cx="330" cy="160" r="2"></circle>
+<circle class="fill-outline/40" cx="430" cy="190" r="2.5"></circle>
+<circle class="fill-outline/40" cx="450" cy="240" r="3"></circle>
+<circle class="fill-outline/40" cx="360" cy="270" r="2.5"></circle>
+<circle class="fill-outline/40" cx="340" cy="230" r="2"></circle>
+<circle class="fill-outline/40" cx="280" cy="210" r="3"></circle>
+<circle class="fill-outline/40" cx="480" cy="270" r="2.5"></circle>
+<circle class="fill-outline/40" cx="410" cy="300" r="3"></circle>
+<circle class="fill-outline/40" cx="370" cy="130" r="2.5"></circle>
+<circle class="fill-outline/40" cx="260" cy="290" r="2.5"></circle>
+<circle class="fill-outline/40" cx="510" cy="170" r="2.5"></circle>
+<circle class="fill-outline/40" cx="460" cy="130" r="2.5"></circle>
+</svg>
+<!-- Village Labels -->
+<div class="absolute top-12 left-16 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-[11px] font-semibold text-on-surface tracking-wide shadow-sm backdrop-blur-sm">
+            NANDI HILLS GRAM PANCHAYAT
+          </div>
+<div class="absolute bottom-16 right-16 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-[11px] font-semibold text-on-surface tracking-wide shadow-sm backdrop-blur-sm">
+            DEVANAHALLI REVENUE CIRCLE
+          </div>
+<div class="absolute top-28 right-24 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-[11px] font-semibold text-on-surface-variant tracking-wide shadow-sm backdrop-blur-sm">
+            HOSUR CLUSTER ZONE
+          </div>
+<!-- INDEX CASE (Cow #PS1024 - RT-PCR POSITIVE) -->
+<div class="absolute top-[204px] left-[374px] -translate-x-1/2 -translate-y-1/2 group cursor-pointer">
+<span class="absolute -inset-3 rounded-full bg-error/30 animate-ping"></span>
+<div class="relative w-9 h-9 rounded-full bg-error text-on-error flex items-center justify-center shadow-lg font-bold">
+<span class="material-symbols-outlined text-[20px]">coronavirus</span>
+</div>
+<!-- Marker Tooltip -->
+<div class="absolute -top-14 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-xs rounded-lg px-2.5 py-1 whitespace-nowrap shadow-md pointer-events-none">
+<span class="font-bold text-error-container">Index: Cow #PS1024</span> • Ct 21.4 Positive
+            </div>
+</div>
+<!-- SUSPECTED CASE 1 (Cow #PS1031 - 4.2 km) -->
+<div class="absolute top-[150px] left-[290px] -translate-x-1/2 -translate-y-1/2 group cursor-pointer">
+<div class="relative w-8 h-8 rounded-full bg-[#e65100] text-white flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+</div>
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-xs rounded px-2 py-0.5 whitespace-nowrap shadow-sm">
+              Cow #PS1031 (Suspected • 4.2 km)
+            </div>
+</div>
+<!-- SUSPECTED CASE 2 (Buffalo #PS0872 - 6.8 km) -->
+<div class="absolute top-[290px] left-[460px] -translate-x-1/2 -translate-y-1/2 group cursor-pointer">
+<div class="relative w-8 h-8 rounded-full bg-[#e65100] text-white flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+</div>
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-xs rounded px-2 py-0.5 whitespace-nowrap shadow-sm">
+              Buffalo #PS0872 (Suspected • 6.8 km)
+            </div>
+</div>
+<!-- VETERINARY CLINIC -->
+<div class="absolute top-[180px] left-[490px] -translate-x-1/2 -translate-y-1/2 group cursor-pointer">
+<div class="w-7 h-7 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[16px]">local_hospital</span>
+</div>
+<div class="absolute -top-9 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] rounded px-1.5 py-0.5 whitespace-nowrap">
+              Devanahalli Vet Hospital
+            </div>
+</div>
+<!-- LIMS DIAGNOSTIC LAB -->
+<div class="absolute top-[320px] left-[260px] -translate-x-1/2 -translate-y-1/2 group cursor-pointer">
+<div class="w-7 h-7 rounded-full bg-[#673ab7] text-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[16px]">chips</span>
+</div>
+<div class="absolute -top-9 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] rounded px-1.5 py-0.5 whitespace-nowrap">
+              Bengaluru AH LIMS Node
+            </div>
+</div>
+<!-- FIELD TEAM NORTH-04 (EN ROUTE) -->
+<div class="absolute top-[240px] left-[330px] -translate-x-1/2 -translate-y-1/2 group cursor-pointer animate-bounce">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-[18px]">directions_car</span>
+</div>
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-primary text-on-primary text-[10px] font-semibold rounded px-2 py-0.5 whitespace-nowrap shadow">
+              Team North-04 (3.8 km away)
+            </div>
+</div>
+<!-- MOBILE VET VAN MVU-03 -->
+<div class="absolute top-[130px] left-[420px] -translate-x-1/2 -translate-y-1/2 group cursor-pointer">
+<div class="w-7 h-7 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[15px]">rv_hookup</span>
+</div>
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] rounded px-1.5 py-0.2 whitespace-nowrap">
+              MVU-03 Mobile Clinic (5.1 km)
+            </div>
+</div>
+<!-- Floating Map Compass & Legend Overlay -->
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/95 backdrop-blur-md rounded-lg p-2.5 shadow-md flex flex-col gap-1.5 text-xs text-on-surface">
+<div class="font-label-sm text-label-sm font-bold text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">map</span>
+<span>Grid Legend</span>
+</div>
+<div class="grid grid-cols-2 gap-x-3 gap-y-1 text-[11px]">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-error shrink-0"></span>
+<span>Verified Positive</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-[#e65100] shrink-0"></span>
+<span>Suspected Case</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container shrink-0"></span>
+<span>Field Team Unit</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary shrink-0"></span>
+<span>5km Ring Target</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary shrink-0"></span>
+<span>Vet Clinic / Lab</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-outline/50 shrink-0"></span>
+<span>142 Dairy Holdings</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md rounded-lg px-2.5 py-1 text-xs text-on-surface-variant font-mono shadow-sm">
+            Scale: 1cm = 1.25 km | WGS84
+          </div>
+</div>
+<!-- Quick Summary Bar under map -->
+<div class="p-space-sm bg-surface-container-low flex flex-wrap items-center justify-between gap-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex items-center gap-space-md">
+<span>Perimeter Radius: <strong class="text-on-surface">10.0 km</strong></span>
+<span>Enclosed Area: <strong class="text-on-surface">314.1 sq km</strong></span>
+<span>Susceptible Cattle/Buffalo: <strong class="text-on-surface">428 Head</strong></span>
+</div>
+<div class="flex items-center gap-space-xs text-primary font-semibold">
+<span class="material-symbols-outlined text-[16px]">sync</span>
+<span>Live Geospatial Feed Active</span>
+</div>
+</div>
+</div>
+<!-- Real-Time Response Activity Timeline Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">history_toggle_off</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Real-Time Incident Stream &amp; Cluster Telemetry</h3>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Updated 2m ago</span>
+</div>
+<div class="relative pl-6 space-y-3 mt-2 before:absolute before:left-2 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-container-highest">
+<!-- Item 1 -->
+<div class="relative flex items-start gap-space-sm">
+<span class="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-error ring-4 ring-surface-container-lowest"></span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">RT-PCR Laboratory Verification</span>
+<span class="font-label-sm text-label-sm text-outline">11:46 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cow #PS1024 positive for Lumpy Skin Disease (Ct 21.4). Verified by Dr. Priya Sharma, State Diagnostic Lab.</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="relative flex items-start gap-space-sm">
+<span class="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-tertiary ring-4 ring-surface-container-lowest"></span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Spatial Cluster Triggered</span>
+<span class="font-label-sm text-label-sm text-outline">11:47 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Autonomous spatial scan identified Cow #PS1031 (4.2 km) and Buffalo #PS0872 (6.8 km) with correlating nodular symptoms.</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="relative flex items-start gap-space-sm">
+<span class="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-primary ring-4 ring-surface-container-lowest"></span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">DAHO Cluster Desk Activated</span>
+<span class="font-label-sm text-label-sm text-outline">11:49 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dr. Meera Rao opened government command bridge. 10 km containment perimeter initiated.</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="relative flex items-start gap-space-sm">
+<span class="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-secondary ring-4 ring-surface-container-lowest"></span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Field Team North-04 Staged</span>
+<span class="font-label-sm text-label-sm text-outline">11:51 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">2 Veterinary Officers + 1 Paravet alerted at Devanahalli HQ. Cold-chain sampling kits loaded.</p>
+</div>
+</div>
+<!-- Item 5 (Now) -->
+<div class="relative flex items-start gap-space-sm">
+<span class="absolute -left-6 top-1 w-2.5 h-2.5 rounded-full bg-error animate-pulse ring-4 ring-surface-container-lowest"></span>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-error font-bold">Field Dispatch Pending Authorization</span>
+<span class="font-label-sm text-label-sm text-error font-semibold">NOW (11:54 AM)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">Statutory order awaiting Dr. Meera Rao's electronic token confirmation to initiate on-site swab collection.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN (40% WIDTH) - RESPONSE ACTION & AUTHORIZATION -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Action Plan Header -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-headline-md text-on-surface">Recommended Response Plan</h3>
+<span class="px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm font-bold">Stage 4 of 6</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Actions require authorized DAHO review before dispatching field teams and broadcasting alerts.
+        </p>
+</div>
+<!-- 4 Action Priority Cards -->
+<div class="flex flex-col gap-space-sm">
+<!-- Card 1: Field Verification -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs border-l-4 border-[#e65100]">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[#e65100] text-[20px]">quick_reference</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">1. Field Verification</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container text-[#e65100] font-label-sm text-label-sm font-semibold">2 Suspected Cases</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Deploy rapid paravet team to inspect Cow #PS1031 and Buffalo #PS0872, collect confirmatory RT-PCR swabs, and verify clinical fever.
+          </p>
+<div class="mt-1 pt-2 bg-surface-container-low p-space-xs rounded-lg flex items-center justify-between text-body-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Assigned: Team North-04</span>
+<span class="text-[12px] text-on-surface-variant">2 Vet Officers, 1 Field worker • 3.8 km away</span>
+</div>
+<span class="px-2 py-1 rounded bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">Ready to Deploy</span>
+</div>
+<div class="flex justify-end pt-1">
+<button class="h-9 px-space-md rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm flex items-center gap-space-xs hover:bg-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">person_add</span>
+<span>Review Team Deployment</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Veterinary Clinical Assessment -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs border-l-4 border-tertiary">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[20px]">stethoscope</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">2. Clinical Assessment</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">3 Animals Identified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Coordinate localized clinical examination of affected and ring contact animals; verify isolation protocols and supportive therapy.
+          </p>
+<div class="mt-1 pt-2 bg-surface-container-low p-space-xs rounded-lg flex items-center justify-between text-body-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Lead: Dr. Anil Kumar</span>
+<span class="text-[12px] text-on-surface-variant">Senior Veterinary Officer, Mandya Taluk</span>
+</div>
+<span class="px-2 py-1 rounded bg-tertiary-container/30 text-tertiary font-label-sm text-label-sm font-bold">In Progress</span>
+</div>
+<div class="flex justify-end pt-1">
+<button class="h-9 px-space-md rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm flex items-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>View Clinical Directives</span>
+</button>
+</div>
+</div>
+<!-- Card 3: Laboratory Cold-Chain Queue -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs border-l-4 border-[#eab308]">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[#ca8a04] text-[20px]">science</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">3. Lab Follow-up &amp; Cold-Chain</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-[#fef9c3] text-[#854d0e] font-label-sm text-label-sm font-semibold">2 Swabs Pending</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Expedite viral transport medium (VTM) sampling kits to Bengaluru Diagnostic Lab with high-priority turnaround (&lt;6 hours target).
+          </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Lab Capacity: 18 slots active</span>
+<button class="h-9 px-space-md rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm flex items-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">chips</span>
+<span>Open Lab Intake Queue</span>
+</button>
+</div>
+</div>
+<!-- Card 4: Farmer Protection & Community Alerts -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs border-l-4 border-primary">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">campaign</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">4. Farmer Community Alerts</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-secondary-fixed/40 text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">Advisory Staged</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Targeted advisory for 142 dairy farmers across Nandi Hills &amp; Devanahalli. Multi-channel IVR call + WhatsApp blast localized in Kannada &amp; English.
+          </p>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Dial 1962 Toll-Free Help Desk Routed</span>
+<button class="h-9 px-space-md rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm flex items-center gap-space-xs transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">record_voice_over</span>
+<span>Review Voice Script</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Containment Action Checklist -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">Containment Action Checklist</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">2 of 8 Completed</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-500" style="width: 25%"></div>
+</div>
+<div class="space-y-2 mt-1">
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-0" disabled="" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">Identify verified cases (Cow #PS1024 PCR positive)</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input checked="" class="w-5 h-5 rounded text-primary focus:ring-0" disabled="" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through">Map suspected cluster zone (10 km perimeter established)</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input class="w-5 h-5 rounded text-primary focus:ring-0" id="chk-verify" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Field-verify nearby suspected reports (Team North-04 ready)</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input class="w-5 h-5 rounded text-primary focus:ring-0" id="chk-haat" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Assess livestock movement &amp; weekly haat market risk</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input class="w-5 h-5 rounded text-primary focus:ring-0" id="chk-vaccine" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Review ring vaccination coverage &amp; cold-chain stocks</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input class="w-5 h-5 rounded text-primary focus:ring-0" id="chk-farms" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Target 142 vulnerable smallholder dairy farms</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input class="w-5 h-5 rounded text-primary focus:ring-0" id="chk-advisory" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Dispatch localized bilingual farmer guidance</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer select-none">
+<input class="w-5 h-5 rounded text-primary focus:ring-0" id="chk-reschedule" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Schedule 48-hour clinical re-assessment</span>
+</label>
+</div>
+</div>
+<!-- Movement Risk & Ring Vaccination Intelligence Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm">
+<!-- Card A: Movement Risk -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-xs">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold">Livestock Movement</span>
+<span class="px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">High Risk</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              3 movement corridors intersect weekly Nandi cattle haat. Movement restriction requires DAHO statutory order under PCA Act 1960.
+            </p>
+</div>
+<button class="mt-2 w-full py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold text-center transition-colors" type="button">
+            Review Movement Corridors
+          </button>
+</div>
+<!-- Card B: Ring Immunity -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-xs">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold">Ring Vaccination</span>
+<span class="px-2 py-0.5 rounded bg-secondary-fixed/50 text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">Target 85%</span>
+</div>
+<div class="mt-2 flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-primary">64%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Current Zone Coverage</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline mt-0.5">
+              142 susceptible head. 200 goat pox vaccine doses reserved at Mandya depot.
+            </p>
+</div>
+<button class="mt-2 w-full py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold text-center transition-colors" type="button">
+            Plan Ring Vaccination
+          </button>
+</div>
+</div>
+<!-- Field Team Readiness Strip -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface font-bold">Field Unit Readiness Status</span>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-xs pt-1">
+<div class="p-space-xs rounded-lg bg-surface-container-low flex flex-col">
+<div class="flex items-center gap-1 text-primary">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+<span class="font-label-sm text-label-sm font-bold">Team North-04</span>
+</div>
+<span class="text-[12px] text-on-surface-variant">Available • 3.8 km away</span>
+<span class="text-[11px] text-outline">Equipped with VTM kits</span>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container-low flex flex-col">
+<div class="flex items-center gap-1 text-tertiary">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-label-sm text-label-sm font-bold">MVU-03 Unit</span>
+</div>
+<span class="text-[12px] text-on-surface-variant">Standby • 5.1 km away</span>
+<span class="text-[11px] text-outline">Mobile Lab + Fridge</span>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container-low flex flex-col opacity-75">
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span class="font-label-sm text-label-sm font-bold">Team Central-02</span>
+</div>
+<span class="text-[12px] text-on-surface-variant">Busy • 8.4 km away</span>
+<span class="text-[11px] text-outline">Routine Brucella screening</span>
+</div>
+</div>
+</div>
+<!-- Targeted Farmer Advisory Preview Box -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">cell_tower</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">Localized Broadcast Preview (Kannada &amp; English)</span>
+</div>
+<button class="p-1 rounded text-primary hover:bg-primary/10" title="Audio Preview" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container font-mono text-[12px] text-on-surface leading-relaxed">
+<p class="text-primary font-bold">ಗಮನಿಸಿ (Alert):</p>
+<p class="mt-0.5">ನಿಮ್ಮ ಪ್ರದೇಶದಲ್ಲಿ ಜಾನುವಾರು ಚರ್ಮ ಗಂಟು ರೋಗ (LSD) ಲಕ್ಷಣಗಳು ಕಂಡುಬಂದಿವೆ. ದನಗಳಿಗೆ ಜ್ವರ ಮತ್ತು ಚರ್ಮದ ಗಂಟುಗಳಿದ್ದರೆ ಪ್ರತ್ಯೇಕವಾಗಿರಿಸಿ. ತುರ್ತು ಸಹಾಯಕ್ಕಾಗಿ ಉಚಿತ 1962 ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ.</p>
+<p class="mt-1 text-outline">Targeting: 142 registered holdings in Nandi Hills &amp; Hosur • SMS &amp; Automated IVR Voice Dial</p>
+</div>
+</div>
+<!-- PRIMARY AUTHORIZATION & ESCALATION PANEL -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-space-md flex flex-col gap-space-md border-2 border-primary-container">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<div class="w-10 h-10 rounded-lg bg-primary-container text-on-primary flex items-center justify-center font-bold">
+<span class="material-symbols-outlined text-[22px]">gavel</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface leading-tight">District AH Officer Authorization</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Official Order Ref #KA-AH-2024-C089</span>
+</div>
+</div>
+<span class="px-2 py-1 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-bold">Action Needed</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-lg text-body-sm text-on-surface flex flex-col gap-1">
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Designated Officer:</span>
+<span class="font-semibold">Dr. Meera Rao (DAHO Meerut / Special Karnataka Node)</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Cluster Scope:</span>
+<span>Nandi Hills Corridor (2 Gram Panchayats)</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">Immediate Action:</span>
+<span class="text-primary font-bold">Dispatch Team North-04 for Confirmatory Swabs</span>
+</div>
+</div>
+<p class="text-[12px] text-outline leading-tight">
+          Statutory Notice: Authorizing will execute real-time notification to field officers and lock veterinary evidence chain under Section 12 of Prevention &amp; Control of Infectious Animal Diseases Act.
+        </p>
+<!-- CTA Buttons -->
+<div class="flex flex-col gap-space-xs">
+<button class="w-full h-14 rounded-xl bg-primary text-on-primary font-headline-sm text-headline-sm flex items-center justify-center gap-space-sm hover:bg-primary/90 shadow-md transition-all active:scale-[0.99]" id="btn-authorize" type="button">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+<span>AUTHORIZE CLUSTER RESPONSE PLAN</span>
+</button>
+<div class="flex items-center gap-space-sm">
+<button class="flex-1 h-11 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors" type="button">
+              Save Plan Draft
+            </button>
+<button class="flex-1 h-11 rounded-lg bg-surface-container text-error font-label-md text-label-md hover:bg-error-container hover:text-on-error-container transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">crisis_alert</span>
+<span>Escalate to State Cell</span>
+</button>
+</div>
+</div>
+<!-- Governance Badge -->
+<div class="pt-2 flex items-center justify-center gap-space-xs text-[11px] text-outline text-center">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span>Role-Based Governance • DAHO Token #DR-7712 • NDDB / INAPH Compliant • Farmer PII Masked</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Notification Banner Modal / Toast (Hidden by default, triggered by Authorization) -->
+<div class="fixed inset-0 z-50 bg-black/40 backdrop-blur-sm flex items-center justify-center p-space-md hidden" id="auth-dialog">
+<div class="w-full max-w-lg bg-surface-container-lowest rounded-2xl shadow-2xl p-space-lg flex flex-col gap-space-md animate-in fade-in zoom-in-95 duration-200">
+<div class="w-14 h-14 rounded-2xl bg-primary-container text-on-primary flex items-center justify-center mx-auto shadow-md">
+<span class="material-symbols-outlined text-[32px]">task_alt</span>
+</div>
+<div class="text-center">
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Response Plan Dispatched!</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+          Statutory dispatch order Ref #KA-AH-2024-C089 has been digitally signed and published to field devices.
+        </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-xs text-body-sm">
+<div class="flex items-center justify-between py-1">
+<span class="text-on-surface-variant">Team North-04:</span>
+<span class="text-primary font-bold">Dispatched with GPS Route</span>
+</div>
+<div class="flex items-center justify-between py-1">
+<span class="text-on-surface-variant">Farmer Advisory (142 dairy holdings):</span>
+<span class="text-primary font-bold">Queued for SMS Broadcast</span>
+</div>
+<div class="flex items-center justify-between py-1">
+<span class="text-on-surface-variant">Mandya Vaccine Depot:</span>
+<span class="font-semibold">200 Doses Reserved for Ring Zone</span>
+</div>
+</div>
+<div class="flex gap-space-sm pt-2">
+<button class="w-full h-12 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg font-bold hover:bg-primary/90 transition-colors" id="btn-close-modal" type="button">
+          Return to Operations Center
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const authBtn = document.getElementById('btn-authorize');
+    const authModal = document.getElementById('auth-dialog');
+    const closeModalBtn = document.getElementById('btn-close-modal');
+
+    if (authBtn && authModal) {
+      authBtn.addEventListener('click', () => {
+        authModal.classList.remove('hidden');
+      });
+    }
+
+    if (closeModalBtn && authModal) {
+      closeModalBtn.addEventListener('click', () => {
+        authModal.classList.add('hidden');
+      });
+    }
+  })();
+</script></main></div></body></html>

@@ -1,0 +1,373 @@
+{
+  "@@locale": "en",
+  "appName": "PashuSetu",
+  "tagline": "Livestock health care",
+  "signIn": "Sign in",
+  "signingIn": "Signing in…",
+  "email": "Email",
+  "password": "Password",
+  "newFarmer": "New farmer? Create an account",
+  "createAccount": "Create account",
+  "haveAccount": "Already registered? Sign in",
+  "fullName": "Full name",
+  "phone": "Phone number",
+  "village": "Village",
+  "district": "District",
+  "fieldRequired": "Required",
+  "invalidEmail": "Enter a valid email",
+  "passwordTooShort": "At least 6 characters",
+  "loginFailed": "Email or password is wrong",
+  "professionalUseWeb": "This app is for farmers. Veterinarians, laboratory staff and officers please use the PashuSetu web dashboard.",
+  "signOut": "Sign out",
+  "navHome": "Home",
+  "navAnimals": "My Animals",
+  "navHealth": "Health",
+  "navAlerts": "Alerts",
+  "navProfile": "Profile",
+  "namaste": "Namaste, {name}",
+  "@namaste": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "myHerd": "My herd",
+  "animalsRegistered": "{count, plural, =0{No animals registered} =1{1 animal registered} other{{count} animals registered}}",
+  "@animalsRegistered": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statusNoConcern": "No concerns",
+  "statusWatch": "Watch",
+  "statusWithVet": "With vet",
+  "statusIsolate": "Isolate",
+  "checkMyAnimal": "Check my animal",
+  "checkMyAnimalSub": "Photos, symptoms and voice note",
+  "recentChecks": "Recent health checks",
+  "noChecks": "No health checks yet",
+  "seeAll": "See all",
+  "activeAlerts": "{count, plural, =1{1 disease alert in your area} other{{count} disease alerts in your area}}",
+  "@activeAlerts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pendingUploads": "{count, plural, =1{1 health check waiting to upload} other{{count} health checks waiting to upload}}",
+  "@pendingUploads": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "uploadNow": "Upload now",
+  "savedOffline": "No internet. The health check is saved on your phone and will upload when you are online.",
+  "uploadedPending": "{count, plural, =1{1 saved health check uploaded} other{{count} saved health checks uploaded}}",
+  "@uploadedPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "riskLow": "Low risk",
+  "riskModerate": "Moderate risk",
+  "riskHigh": "High risk",
+  "riskUrgent": "Urgent",
+  "caseSubmitted": "Submitted",
+  "caseScreened": "Checked",
+  "caseVetReview": "With veterinarian",
+  "caseLabPending": "Lab test in progress",
+  "caseConfirmed": "Confirmed",
+  "caseClosed": "Closed",
+  "addAnimal": "Add animal",
+  "editAnimal": "Edit animal",
+  "tagNumber": "Ear tag number",
+  "animalName": "Name",
+  "species": "Animal type",
+  "speciesCattle": "Cow / Bull",
+  "speciesBuffalo": "Buffalo",
+  "speciesGoat": "Goat",
+  "speciesSheep": "Sheep",
+  "speciesOther": "Other",
+  "breed": "Breed",
+  "sex": "Sex",
+  "female": "Female",
+  "male": "Male",
+  "birthDate": "Date of birth",
+  "ageYears": "{years, plural, =0{Under 1 year} =1{1 year} other{{years} years}}",
+  "@ageYears": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      }
+    }
+  },
+  "notes": "Notes",
+  "save": "Save",
+  "saving": "Saving…",
+  "saved": "Saved",
+  "delete": "Delete",
+  "cancel": "Cancel",
+  "deleteAnimal": "Delete animal",
+  "deleteAnimalConfirm": "Delete this animal and all its health records?",
+  "addPhoto": "Add photo",
+  "changePhoto": "Change photo",
+  "noAnimals": "Add your first animal to start health checks",
+  "tagExists": "An animal with this ear tag already exists",
+  "lastChecked": "Last check: {date}",
+  "@lastChecked": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "neverChecked": "Not checked yet",
+  "healthRecord": "Health record",
+  "vaccinations": "Vaccinations",
+  "treatments": "Treatments",
+  "consultations": "Veterinarian visits",
+  "labResults": "Lab results",
+  "healthChecks": "Health checks",
+  "addVaccination": "Add vaccination",
+  "vaccineName": "Vaccine",
+  "givenOn": "Given on",
+  "nextDue": "Next due",
+  "givenBy": "Given by",
+  "nextDueOn": "Next due {date}",
+  "@nextDueOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "nothingRecorded": "Nothing recorded yet",
+  "prescribedBy": "Prescribed by {name}",
+  "@prescribedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "stepOf": "Step {step} of {total}",
+  "@stepOf": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "whichAnimal": "Which animal is unwell?",
+  "takePhotos": "Take photos",
+  "photosHint": "Clear photos help the veterinarian. Photograph the parts where you see a problem.",
+  "areaMouth": "Mouth & muzzle",
+  "areaSkin": "Skin & body",
+  "areaEyes": "Eyes & head",
+  "areaHooves": "Hooves & legs",
+  "camera": "Camera",
+  "gallery": "Gallery",
+  "remove": "Remove",
+  "next": "Next",
+  "skipPhotos": "Continue without photos",
+  "photosTaken": "{count} of 4 photos",
+  "@photosTaken": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "whatDoYouNotice": "What do you notice?",
+  "dangerSigns": "Danger signs",
+  "feedingAndMilk": "Feeding and milk",
+  "generalSigns": "General signs",
+  "sinceWhen": "Since when?",
+  "durToday": "Today",
+  "dur12": "1-2 days",
+  "dur35": "3-5 days",
+  "durMore": "More than 5 days",
+  "notesHint": "Anything else to tell the vet? (optional)",
+  "voiceNote": "Voice note",
+  "voiceNoteHint": "Describe the problem in your own words",
+  "tapToRecord": "Tap to record",
+  "recording": "Recording… {seconds}s",
+  "@recording": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "stop": "Stop",
+  "play": "Play",
+  "micPermission": "Allow microphone access to record a voice note",
+  "getHealthCheck": "Get health check",
+  "needSomething": "Add at least one symptom, photo or voice note",
+  "checking": "Checking your animal…",
+  "uploading": "Uploading photos and details…",
+  "resultTitle": "Health check result",
+  "disclaimer": "This is a preliminary screening only, not a diagnosis. A veterinarian must examine the animal to confirm any disease.",
+  "possibleConditions": "Possible conditions",
+  "matchPercent": "{percent}% match",
+  "@matchPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "noPattern": "The symptoms do not match a specific disease pattern.",
+  "whatToDo": "What to do now",
+  "adviceLow": "No serious warning signs found. Keep watching the animal and check again if it gets worse.",
+  "adviceModerate": "Some warning signs found. Keep the animal separate from the herd and ask a veterinarian to review.",
+  "adviceHigh": "Serious warning signs found. Isolate the animal now, do not move or sell animals, and ask a veterinarian to review.",
+  "adviceUrgent": "Emergency signs found. Isolate the animal and call a veterinarian or the 1962 animal helpline now.",
+  "confidence": "Confidence {percent}%",
+  "@confidence": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "basedOnSymptoms": "Based on the symptoms you reported. Photos are sent to the veterinarian.",
+  "nearbyCases": "{count, plural, =1{1 serious case reported within 5 km recently} other{{count} serious cases reported within 5 km recently}}",
+  "@nearbyCases": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "riskScore": "Risk score {score} / 100",
+  "@riskScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "askVet": "Ask a veterinarian to review",
+  "sentToVet": "Sent to veterinarian",
+  "assignedTo": "Assigned to {name}",
+  "@assignedTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "listen": "Listen",
+  "callHelpline": "Call 1962",
+  "done": "Done",
+  "progress": "Progress",
+  "stepChecked": "Health check",
+  "stepVet": "Vet review",
+  "stepLab": "Lab test",
+  "stepResult": "Result",
+  "vetNotes": "Veterinarian notes",
+  "diagnosis": "Diagnosis",
+  "advice": "Advice",
+  "labTest": "Lab test",
+  "labRequested": "Requested",
+  "labSampleCollected": "Sample collected",
+  "labReceived": "Received at lab",
+  "labTesting": "Testing",
+  "labCompleted": "Completed",
+  "labRejected": "Rejected",
+  "outcomePositive": "Positive",
+  "outcomeNegative": "Negative",
+  "outcomeInconclusive": "Inconclusive",
+  "confirmedDisease": "Confirmed: {disease}",
+  "@confirmedDisease": {
+    "placeholders": {
+      "disease": {
+        "type": "String"
+      }
+    }
+  },
+  "photos": "Photos",
+  "symptoms": "Symptoms",
+  "yourVoiceNote": "Your voice note",
+  "diseaseAlerts": "Disease alerts",
+  "noAlerts": "No disease alerts in your area",
+  "alertArea": "Area: {km} km around",
+  "@alertArea": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "issuedBy": "Issued by {name}",
+  "@issuedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "severityInfo": "Information",
+  "severityWarning": "Warning",
+  "severityCritical": "Critical",
+  "alertsNeedLocation": "Save your location in Profile to receive alerts for your area.",
+  "profile": "Profile",
+  "language": "Language",
+  "myLocation": "My farm location",
+  "useCurrentLocation": "Use my current location",
+  "locationSaved": "Location saved",
+  "locationNotSet": "Not set",
+  "locationDenied": "Location permission is off. Turn it on in phone settings.",
+  "about": "PashuSetu helps farmers find animal health problems early and reach a veterinarian. Results are preliminary; always consult a veterinarian.",
+  "errorGeneric": "Something went wrong. Please try again.",
+  "serverUnreachable": "Cannot reach the PashuSetu server. Check your internet.",
+  "retry": "Retry",
+  "loading": "Loading…",
+  "photoCheck": "Photo check",
+  "photoLooksHealthy": "No disease signs seen",
+  "photoSignsOf": "Signs of {disease} ({percent}%)",
+  "@photoSignsOf": {
+    "placeholders": {
+      "disease": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "photoNotAnalysed": "Photo saved for the vet",
+  "issueTooDark": "Too dark",
+  "issueTooBright": "Too bright",
+  "issueBlurry": "Blurry",
+  "issueTooSmall": "Too small",
+  "issueUnreadable": "Could not read the photo",
+  "retakeHint": "Not used in the check. Next time take it in daylight and hold the phone steady.",
+  "whatWeHeard": "What we heard",
+  "fromVoice": "from voice note",
+  "vaccinatedNote": "Vaccinated against {disease} on {date}: this lowers the chance.",
+  "@vaccinatedNote": {
+    "placeholders": {
+      "disease": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "recentCasesNote": "This animal had a serious check in the last 30 days.",
+  "healthHistory": "Health history"
+}
